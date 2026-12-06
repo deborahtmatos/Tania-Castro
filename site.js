@@ -44,13 +44,23 @@ window.TC = {
         return 'https://wa.me/' + this.WHATSAPP + '?text=' + encodeURIComponent(texto);
     },
 
-    // No site publicado (Netlify), as fotos enviadas pelo celular são reduzidas automaticamente.
-    // No computador (localhost) usa a foto original.
+    // Endereço da pasta principal do site (onde está este site.js).
+    // Ex.: "http://localhost:8000/" ou "https://deborahtmatos.github.io/Tania-Castro/"
+    BASE: (document.currentScript && document.currentScript.src)
+        ? new URL('./', document.currentScript.src).href
+        : location.origin + '/',
+
+    // Caminhos do painel começam com "/" (ex.: /img/produtos/foto.jpg) e são relativos à pasta
+    // principal do site, que no GitHub Pages fica dentro de /Tania-Castro/.
+    // Na Netlify, as fotos enviadas pelo celular também são reduzidas automaticamente.
     foto: function (caminho, largura) {
         if (!caminho) return '';
-        const local = ['localhost', '127.0.0.1', ''].indexOf(location.hostname) !== -1;
-        if (local || /^https?:/.test(caminho)) return caminho;
-        return '/.netlify/images?url=' + encodeURIComponent(caminho) + '&w=' + (largura || 700) + '&q=80';
+        if (/^https?:/.test(caminho)) return caminho;
+        const relativo = caminho.replace(/^\/+/, '');
+        if (/\.netlify\.app$/.test(location.hostname)) {
+            return '/.netlify/images?url=' + encodeURIComponent('/' + relativo) + '&w=' + (largura || 700) + '&q=80';
+        }
+        return this.BASE + relativo;
     },
 
     // Evita que um texto cadastrado quebre o HTML da página
