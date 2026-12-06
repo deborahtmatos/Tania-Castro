@@ -1,0 +1,243 @@
+/* =========================================================
+   Orações
+   ========================================================= */
+
+/* Cartões em colunas (as orações têm tamanhos diferentes) */
+.oracoes-grid {
+    columns: 2 380px;
+    column-gap: 30px;
+}
+
+.oracoes-grid .catalogo-aviso {
+    column-span: all;
+}
+
+.oracao-card {
+    break-inside: avoid;
+    background: var(--branco);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+    padding: 34px 34px 26px;
+    margin-bottom: 30px;
+    position: relative;
+    border-top: 3px solid var(--dourado-claro);
+}
+
+.oracao-categoria {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--dourado-texto);
+}
+
+.oracao-card h2 {
+    font-size: 1.8rem;
+    margin: 6px 0 16px;
+}
+
+.oracao-texto {
+    font-family: var(--fonte-titulo);
+    font-size: 1.22rem;
+    line-height: 1.6;
+    color: #3B3833;
+    white-space: pre-line;
+    margin: 0 0 22px;
+}
+
+.oracao-acoes {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-top: 16px;
+    border-top: 1px solid var(--linha);
+}
+
+.btn-acao {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 50px;
+    border: 1px solid var(--linha);
+    background: var(--branco);
+    color: var(--azul);
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.88rem;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-acao:hover {
+    background: var(--azul);
+    border-color: var(--azul);
+    color: var(--branco);
+}
+
+.btn-acao .fa-whatsapp {
+    color: var(--whatsapp);
+}
+
+.btn-acao:hover .fa-whatsapp {
+    color: inherit;
+}
+
+/* ---------- Como rezar o Terço ---------- */
+.terco-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.terco-passos {
+    list-style: none;
+    counter-reset: passo;
+    padding: 0;
+    margin: 0;
+}
+
+.terco-passos li {
+    counter-increment: passo;
+    position: relative;
+    padding: 0 0 22px 60px;
+    color: var(--texto-suave);
+}
+
+.terco-passos li::before {
+    content: counter(passo);
+    position: absolute;
+    left: 0;
+    top: -4px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--branco);
+    border: 1.5px solid var(--dourado);
+    color: var(--azul);
+    font-family: var(--fonte-titulo);
+    font-weight: 700;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* linha ligando os passos */
+.terco-passos li:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 19px;
+    top: 40px;
+    bottom: 2px;
+    border-left: 2px dotted var(--dourado);
+}
+
+.terco-passos strong {
+    color: var(--azul);
+}
+
+.misterios {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.misterio-card {
+    background: var(--branco);
+    border-radius: var(--raio);
+    padding: 24px 24px 18px;
+    box-shadow: var(--sombra);
+    position: relative;
+    border: 2px solid transparent;
+}
+
+.misterio-card.hoje {
+    border-color: var(--dourado);
+}
+
+.misterio-card.hoje::before {
+    content: 'Hoje';
+    position: absolute;
+    top: -12px;
+    right: 18px;
+    background: var(--dourado);
+    color: var(--azul-escuro);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 3px 12px;
+    border-radius: 50px;
+}
+
+.misterio-dias {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--dourado-texto);
+}
+
+.misterio-card h3 {
+    font-size: 1.45rem;
+    margin: 4px 0 10px;
+}
+
+.misterio-card ol {
+    margin: 0;
+    padding-left: 20px;
+    color: var(--texto-suave);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.terco-chamada {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.terco-chamada p {
+    font-family: var(--fonte-titulo);
+    font-style: italic;
+    font-size: 1.35rem;
+    color: var(--azul);
+}
+
+/* Aviso "Oração copiada!" */
+.aviso-copiado {
+    position: fixed;
+    left: 50%;
+    bottom: 30px;
+    transform: translateX(-50%);
+    background: var(--azul-escuro);
+    color: var(--branco);
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-weight: 700;
+    box-shadow: var(--sombra-forte);
+    z-index: 1100;
+}
+
+.aviso-copiado i {
+    color: var(--dourado);
+    margin-right: 6px;
+}
+
+@media (max-width: 900px) {
+    .terco-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .misterios {
+        grid-template-columns: 1fr;
+    }
+
+    .oracao-card {
+        padding: 28px 22px 22px;
+    }
+}

@@ -1,0 +1,64 @@
+{
+  "oracoes": [
+    {
+      "titulo": "Sinal da Cruz",
+      "categoria": "Orações do dia a dia",
+      "texto": "Pelo sinal da Santa Cruz,\nlivrai-nos, Deus, Nosso Senhor,\ndos nossos inimigos.\nEm nome do Pai, do Filho e do Espírito Santo.\nAmém."
+    },
+    {
+      "titulo": "Pai-Nosso",
+      "categoria": "Orações do dia a dia",
+      "texto": "Pai nosso que estais nos céus,\nsantificado seja o vosso nome;\nvenha a nós o vosso reino;\nseja feita a vossa vontade,\nassim na terra como no céu.\nO pão nosso de cada dia nos dai hoje;\nperdoai-nos as nossas ofensas,\nassim como nós perdoamos a quem nos tem ofendido;\ne não nos deixeis cair em tentação,\nmas livrai-nos do mal.\nAmém."
+    },
+    {
+      "titulo": "Ave-Maria",
+      "categoria": "Orações a Nossa Senhora",
+      "texto": "Ave Maria, cheia de graça,\no Senhor é convosco;\nbendita sois vós entre as mulheres,\ne bendito é o fruto do vosso ventre, Jesus.\nSanta Maria, Mãe de Deus,\nrogai por nós, pecadores,\nagora e na hora de nossa morte.\nAmém."
+    },
+    {
+      "titulo": "Glória ao Pai",
+      "categoria": "Orações do dia a dia",
+      "texto": "Glória ao Pai, ao Filho e ao Espírito Santo.\nComo era no princípio, agora e sempre.\nAmém."
+    },
+    {
+      "titulo": "Creio (Símbolo dos Apóstolos)",
+      "categoria": "Orações do dia a dia",
+      "texto": "Creio em Deus Pai todo-poderoso,\ncriador do céu e da terra;\ne em Jesus Cristo, seu único Filho, nosso Senhor,\nque foi concebido pelo poder do Espírito Santo;\nnasceu da Virgem Maria;\npadeceu sob Pôncio Pilatos,\nfoi crucificado, morto e sepultado;\ndesceu à mansão dos mortos;\nressuscitou ao terceiro dia;\nsubiu aos céus,\nestá sentado à direita de Deus Pai todo-poderoso,\ndonde há de vir a julgar os vivos e os mortos.\nCreio no Espírito Santo,\nna santa Igreja Católica,\nna comunhão dos santos,\nna remissão dos pecados,\nna ressurreição da carne,\nna vida eterna.\nAmém."
+    },
+    {
+      "titulo": "Salve-Rainha",
+      "categoria": "Orações a Nossa Senhora",
+      "texto": "Salve, Rainha, Mãe de misericórdia,\nvida, doçura e esperança nossa, salve!\nA vós bradamos, os degredados filhos de Eva;\na vós suspiramos, gemendo e chorando\nneste vale de lágrimas.\nEia, pois, advogada nossa,\nesses vossos olhos misericordiosos a nós volvei;\ne, depois deste desterro, mostrai-nos Jesus,\nbendito fruto do vosso ventre,\nó clemente, ó piedosa, ó doce sempre Virgem Maria.\n\nRogai por nós, santa Mãe de Deus,\npara que sejamos dignos das promessas de Cristo.\nAmém."
+    },
+    {
+      "titulo": "Lembrai-vos (Memorare)",
+      "categoria": "Orações a Nossa Senhora",
+      "texto": "Lembrai-vos, ó piíssima Virgem Maria,\nque nunca se ouviu dizer que algum daqueles\nque têm recorrido à vossa proteção,\nimplorado a vossa assistência\ne reclamado o vosso socorro,\nfosse por vós desamparado.\nAnimado eu, pois, com igual confiança,\na vós, ó Virgem entre todas singular,\ncomo a Mãe recorro, de vós me valho\ne, gemendo sob o peso dos meus pecados,\nme prostro a vossos pés.\nNão desprezeis as minhas súplicas,\nó Mãe do Verbo de Deus humanado,\nmas dignai-vos de as ouvir propícia\ne de me alcançar o que vos rogo.\nAmém."
+    },
+    {
+      "titulo": "Santo Anjo",
+      "categoria": "Anjos e santos",
+      "texto": "Santo Anjo do Senhor,\nmeu zeloso guardador,\nse a ti me confiou a piedade divina,\nsempre me rege, me guarde,\nme governe e me ilumine.\nAmém."
+    },
+    {
+      "titulo": "Oração a São Miguel Arcanjo",
+      "categoria": "Anjos e santos",
+      "texto": "São Miguel Arcanjo,\ndefendei-nos no combate;\nsede o nosso refúgio contra as maldades e ciladas do demônio.\nOrdene-lhe Deus, instantemente o pedimos;\ne vós, Príncipe da Milícia Celeste,\npelo divino poder,\nprecipitai no inferno a Satanás\ne aos outros espíritos malignos\nque andam pelo mundo para perder as almas.\nAmém."
+    },
+    {
+      "titulo": "Vinde, Espírito Santo",
+      "categoria": "Orações do dia a dia",
+      "texto": "Vinde, Espírito Santo,\nenchei os corações dos vossos fiéis\ne acendei neles o fogo do vosso amor.\nEnviai o vosso Espírito e tudo será criado,\ne renovareis a face da terra.\n\nOremos: Ó Deus, que instruístes os corações dos vossos fiéis\ncom a luz do Espírito Santo,\nconcedei-nos que no mesmo Espírito\nsaibamos o que é reto\ne gozemos sempre de suas consolações.\nPor Cristo, Senhor nosso.\nAmém."
+    },
+    {
+      "titulo": "Ato de Contrição",
+      "categoria": "Orações do dia a dia",
+      "texto": "Senhor meu Jesus Cristo,\nDeus e Homem verdadeiro, Criador e Redentor meu,\npor serdes vós quem sois, sumamente bom\ne digno de ser amado sobre todas as coisas,\ne porque vos amo e estimo,\npesa-me, Senhor, de todo o meu coração,\nde vos ter ofendido;\ne proponho firmemente,\najudado com os auxílios da vossa divina graça,\nemendar-me e nunca mais vos tornar a ofender.\nEspero alcançar o perdão das minhas culpas\npela vossa infinita misericórdia.\nAmém."
+    },
+    {
+      "titulo": "Oração de Fátima",
+      "categoria": "Orações do Terço",
+      "texto": "Ó meu Jesus, perdoai-nos,\nlivrai-nos do fogo do inferno,\nlevai as almas todas para o céu\ne socorrei principalmente as que mais precisarem."
+    }
+  ]
+}

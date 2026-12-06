@@ -1,341 +1,524 @@
-/* Configurações gerais */
-body {
-    font-family: 'Arial', 'Verdana', sans-serif;
-    /* Fonte de fácil leitura e sem serifa */
-    line-height: 1.8; /* Aumentar o espaçamento para facilitar a leitura */
-    margin: 0;
-    padding: 0;
-    background: #F5F5F5;
-    /* Fundo cinza claro neutro */
-    color: #333333;
-    /* Texto em cinza escuro para melhor contraste */
+/* =========================================================
+   Página inicial
+   ========================================================= */
+
+/* ---------- Destaque principal (hero) ---------- */
+.hero {
+    padding: 70px 0 90px;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(194, 161, 91, 0.14), transparent 45%),
+        radial-gradient(circle at 10% 90%, rgba(242, 215, 218, 0.45), transparent 40%),
+        var(--marfim);
 }
 
-/* Header */
-header {
-    background-color: #3DADB8;
-    /* Turquesa Suave */
-    text-align: center;
-    padding: 30px 0;
-    border-bottom: 3px solid #8FB399;
-    /* Linha verde suave */
-}
-
-.header-container {
-    display: flex;
-    flex-direction: column;
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
     align-items: center;
+    gap: 60px;
 }
 
-.logo {
-    max-width: 150px;
-    margin-bottom: 10px;
+.hero h1 em {
+    font-style: italic;
+    font-weight: 500;
+    color: var(--dourado-texto);
 }
 
-h1 {
-    color: #FFFFFF;
-    /* Cor do texto do título principal */
-    font-size: 2.2rem;
-    margin: 10px 0;
-    font-weight: bold;
+.hero-descricao {
+    font-size: 1.15rem;
+    color: var(--texto-suave);
+    max-width: 520px;
+    margin-bottom: 32px;
 }
 
-/* Navegação */
-nav {
-    background-color: #3DADB8;
-    /* Turquesa Suave */
-    padding: 15px 0;
-    border-bottom: 2px solid #8FB399;
-    /* Linha verde suave */
-}
-
-.nav-links {
-    list-style: none;
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    margin: 0;
-    padding: 0;
-}
-
-.nav-links a {
-    color: #FFFFFF;
-    /* Texto dos links em branco */
-    text-decoration: none;
-    font-weight: bold;
-    font-family: 'Verdana', sans-serif;
-    padding: 10px 15px;
-    transition: color 0.3s ease, border-bottom 0.3s ease;
-}
-
-.nav-links a:hover {
-    color: #8FB399;
-    /* Verde suave no hover */
-    border-bottom: 2px solid #8FB399;
-    /* Linha verde suave */
-}
-
-/* Conteúdo Principal */
-main {
-    padding: 50px 20px;
-    background-color: #F5F5F5;
-    /* Fundo cinza claro */
-}
-
-section {
-    margin-bottom: 50px;
-    text-align: center;
-    font-family: 'Arial', sans-serif;
-}
-
-h2 {
-    font-size: 1.8rem;
-    margin-bottom: 20px;
-    color: #333333;
-    /* Grafite Escuro */
-    position: relative;
-    padding-bottom: 15px;
-    font-weight: bold;
-}
-
-h2::before,
-h2::after {
-    content: '';
-    width: 50px;
-    height: 5px;
-    background-color: #3DADB8;
-    /* Linha turquesa */
-    display: block;
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-}
-
-h2::before {
-    top: -20px;
-}
-
-h2::after {
-    bottom: -20px;
-}
-
-/* Destaque para a seção inicial */
-.highlight-section {
-    background-color: #FFFFFF;
-    /* Branco para destacar */
-    padding: 40px 20px;
-    border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    margin-bottom: 50px;
-    border: 2px solid #3DADB8;
-    /* Borda turquesa */
-}
-
-.highlight-section p {
-    font-size: 1.3rem;
-    color: #333333;
-    /* Cinza escuro para melhor legibilidade */
-    line-height: 1.8;
-    font-family: 'Verdana', sans-serif;
-}
-
-/* Galeria de Imagens */
-.artesanato-gallery {
+.hero-botoes {
     display: flex;
     flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
-    margin-top: 20px;
+    gap: 14px;
+    margin-bottom: 36px;
 }
 
-.artesanato-gallery img {
-    max-width: 220px;
-    border-radius: 8px;
-    border: 3px solid #C19A6B;
-    /* Borda marrom claro */
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+.hero-selos {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 28px;
+    color: var(--texto-suave);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.hero-selos i {
+    color: var(--dourado);
+    margin-right: 6px;
+}
+
+.hero-imagem {
+    position: relative;
+    justify-self: center;
+    width: 100%;
+    max-width: 420px;
+    isolation: isolate; /* mantém a moldura dourada atrás da foto, mas acima do fundo */
+}
+
+/* Moldura em arco, como uma janela de igreja */
+.moldura-arco {
+    position: relative;
+    border-radius: 999px 999px 14px 14px;
+    overflow: hidden;
+    box-shadow: var(--sombra-forte);
+    aspect-ratio: 4 / 5;
+}
+
+.moldura-arco img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-imagem::before {
+    content: '';
+    position: absolute;
+    inset: -14px -14px 14px 14px;
+    border: 1.5px solid var(--dourado);
+    border-radius: 999px 999px 14px 14px;
+    z-index: -1;
+}
+
+.hero-etiqueta {
+    position: absolute;
+    left: -30px;
+    bottom: 36px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--branco);
+    padding: 14px 18px;
+    border-radius: 12px;
+    box-shadow: var(--sombra-forte);
+    font-size: 0.9rem;
+    line-height: 1.35;
+}
+
+.hero-etiqueta i {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--rosa);
+    color: var(--azul);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-etiqueta strong {
+    display: block;
+    color: var(--azul);
+}
+
+.hero-etiqueta span {
+    color: var(--texto-suave);
+}
+
+/* ---------- Destaques ---------- */
+.destaques-grid {
+    display: grid;
+    /* se adapta a qualquer quantidade de peças em destaque */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 350px));
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 44px;
+}
+
+.destaque-card {
+    background: var(--branco);
+    border-radius: var(--raio);
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    display: flex;
+    flex-direction: column;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.artesanato-gallery img:hover {
-    transform: scale(1.05);
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+.destaque-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--sombra-forte);
 }
 
-/* Seção Sobre */
-#sobre {
-    background-color: #FFFFFF;
-    /* Branco para destacar */
-    padding: 40px;
-    border-radius: 8px;
-    text-align: center;
-    margin-bottom: 50px;
-    border: 2px solid #3DADB8;
-    /* Borda turquesa */
+.destaque-foto {
+    display: block;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
 }
 
-#sobre p {
-    font-size: 1.3rem;
-    color: #333333;
-    /* Cinza escuro */
-    line-height: 1.8;
+.destaque-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
 }
 
-/* Botão */
-.button {
-    display: inline-block;
-    padding: 14px 22px;
-    background-color: #8FB399;
-    /* Verde suave */
-    color: #FFFFFF;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 8px;
-    border: none;
-    font-size: 1rem;
-    transition: background-color 0.3s ease, transform 0.3s ease;
-}
-
-.button:hover {
-    background-color: #333333;
-    /* Grafite escuro no hover */
+.destaque-card:hover .destaque-foto img {
     transform: scale(1.05);
 }
 
-/* Footer */
-footer {
-    background-color: #333333;
-    /* Cinza escuro para contraste */
-    color: #FFFFFF;
-    /* Texto em branco */
-    padding: 50px 20px;
-    font-size: 1rem;
-    line-height: 1.8;
-}
-
-.footer-content {
+.destaque-info {
+    padding: 24px;
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
+    flex: 1;
+}
+
+.destaque-categoria {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--dourado-texto);
+    margin-bottom: 6px;
+}
+
+.destaque-info h3 {
+    margin-bottom: 8px;
+}
+
+.destaque-info p {
+    color: var(--texto-suave);
+    font-size: 0.98rem;
+    flex: 1;
+}
+
+.destaque-rodape {
+    display: flex;
+    align-items: center;
     justify-content: space-between;
-    max-width: 1200px;
+    gap: 10px;
+    padding-top: 16px;
+    border-top: 1px solid var(--linha);
+}
+
+.preco {
+    font-family: var(--fonte-titulo);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--azul);
+}
+
+.preco-consulta {
+    font-size: 1.2rem;
+    font-style: italic;
+    font-weight: 600;
+    color: var(--dourado-texto);
+}
+
+.link-seta {
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.link-seta i {
+    margin-left: 4px;
+    transition: transform 0.2s ease;
+}
+
+.link-seta:hover i {
+    transform: translateX(4px);
+}
+
+.destaque-sem-foto {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.4rem;
+    color: var(--dourado);
+    background: var(--marfim-escuro);
+}
+
+/* Card escuro "Tem uma ideia especial?" */
+.destaque-encomenda {
+    background: var(--azul);
+    color: #DCE6EE;
+    justify-content: center;
+    position: relative;
+}
+
+.destaque-encomenda::before {
+    content: '';
+    position: absolute;
+    inset: 12px;
+    border: 1px solid rgba(194, 161, 91, 0.5);
+    border-radius: 6px;
+    pointer-events: none;
+}
+
+.destaque-encomenda-conteudo {
+    padding: 44px 32px;
+    text-align: center;
+    position: relative;
+}
+
+.destaque-encomenda-conteudo > i {
+    font-size: 2.2rem;
+    color: var(--dourado);
+    margin-bottom: 18px;
+}
+
+.destaque-encomenda h3 {
+    color: var(--branco);
+    font-size: 1.9rem;
+}
+
+.destaque-encomenda p {
+    margin-bottom: 26px;
+}
+
+.centro {
+    text-align: center;
+}
+
+/* ---------- Como encomendar ---------- */
+.passos {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    counter-reset: passo;
+}
+
+.passo {
+    text-align: center;
+    padding: 10px 20px;
+    position: relative;
+}
+
+/* linha pontilhada ligando os passos */
+.passo:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 44px;
+    left: calc(50% + 56px);
+    right: calc(-50% + 56px);
+    border-top: 2px dotted var(--dourado);
+}
+
+.passo-icone {
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: var(--branco);
+    border: 1.5px solid var(--dourado-claro);
+    color: var(--azul);
+    font-size: 1.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--sombra);
+}
+
+.passo h3 {
+    font-size: 1.5rem;
+}
+
+.passo p {
+    color: var(--texto-suave);
+    max-width: 280px;
     margin: 0 auto;
+}
+
+/* ---------- Santo do Dia + Orações ---------- */
+.fe-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: 30px;
 }
 
-.footer-section {
-    flex: 1;
-    min-width: 200px;
-    margin-bottom: 20px;
+.fe-card {
+    border-radius: var(--raio);
+    padding: 48px 44px;
+    position: relative;
+    overflow: hidden;
 }
 
-.footer-section h4 {
+.fe-santo {
+    background: var(--branco);
+    box-shadow: var(--sombra);
+    border-top: 4px solid var(--dourado);
+}
+
+.fe-data {
+    font-family: var(--fonte-titulo);
+    font-style: italic;
     font-size: 1.2rem;
-    margin-bottom: 15px;
-    color: #FFDA77;
-    /* Amarelo suave para destaque */
-    text-transform: uppercase;
+    color: var(--texto-suave);
+    margin-bottom: 4px;
 }
 
-.footer-section ul {
-    list-style: none;
-    padding: 0;
+.fe-santo p:not(.fe-data) {
+    color: var(--texto-suave);
+    margin-bottom: 26px;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
 }
 
-.footer-section ul li {
-    margin-bottom: 10px;
+.fe-oracoes {
+    background: linear-gradient(160deg, var(--rosa) 0%, #F8E9EA 100%);
 }
 
-.footer-section ul li a {
-    color: #FFFFFF;
-    text-decoration: none;
-    transition: color 0.3s ease;
+.fe-oracoes p {
+    color: #5A4A4C;
+    max-width: 420px;
 }
 
-.footer-section ul li a:hover {
-    color: #FFDA77;
-    /* Amarelo suave no hover */
+.fe-icone {
+    position: absolute;
+    right: 30px;
+    top: 30px;
+    font-size: 4.5rem;
+    color: rgba(255, 255, 255, 0.75);
 }
 
-.social-icons {
+.selo-breve {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 6px 16px;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.75);
+    color: var(--azul);
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+/* ---------- Sobre ---------- */
+.sobre-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.sobre-logo {
+    background: var(--branco);
+    border-radius: 50%;
+    aspect-ratio: 1 / 1;
     display: flex;
-    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    box-shadow: var(--sombra);
+    outline: 1.5px solid var(--dourado-claro);
+    outline-offset: 12px;
+    max-width: 380px;
+    justify-self: center;
 }
 
-.social-icons a {
-    color: #FFFFFF;
-    font-size: 1.5rem;
-    transition: color 0.3s ease, transform 0.3s ease;
+.sobre-texto p {
+    color: var(--texto-suave);
 }
 
-.social-icons a:hover {
-    color: #FFDA77;
-    /* Amarelo suave no hover */
-    transform: scale(1.1);
+.sobre-texto blockquote {
+    font-family: var(--fonte-titulo);
+    font-style: italic;
+    font-size: 1.6rem;
+    color: var(--azul);
+    margin: 24px 0 28px;
+    padding-left: 20px;
+    border-left: 3px solid var(--dourado);
 }
 
-.footer-section.contact p {
-    margin: 0 0 10px;
-}
-
-.footer-section.contact i {
-    margin-right: 10px;
-}
-
-.footer-section.newsletter form {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.footer-section.newsletter input[type="email"] {
-    padding: 10px;
-    border: 1px solid #CCCCCC;
-    border-radius: 5px;
-    outline: none;
-    font-size: 1rem;
-}
-
-.footer-section.newsletter button {
-    padding: 10px;
-    background-color: #FFDA77;
-    /* Amarelo suave */
-    color: #333333;
-    border: none;
-    border-radius: 5px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
-}
-
-.footer-section.newsletter button:hover {
-    background-color: #FFFFFF;
-    /* Branco no hover */
-    color: #333333;
-}
-
-.footer-bottom {
-    text-align: center;
-    margin-top: 30px;
-    border-top: 1px solid #444444;
-    padding-top: 20px;
-    font-size: 0.9rem;
-    color: #BBBBBB;
-    /* Cinza claro para menos destaque */
-}
-
-/* Responsividade */
-@media (max-width: 768px) {
-    .nav-links {
-        flex-direction: column;
-        gap: 10px;
+/* ---------- Responsivo ---------- */
+@media (max-width: 820px) {
+    .hero {
+        padding: 40px 0 70px;
     }
 
-    section {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        text-align: center;
+    }
+
+    .hero-descricao {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-botoes,
+    .hero-selos {
+        justify-content: center;
+    }
+
+    .hero-imagem {
+        max-width: 320px;
+    }
+
+    .hero-etiqueta {
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: -24px;
+        white-space: nowrap;
         text-align: left;
-        padding: 0 10px;
     }
 
-    main {
-        padding: 30px 10px;
+    .passos {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .passo:not(:last-child)::after {
+        display: none;
+    }
+
+    .fe-grid,
+    .sobre-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-grid {
+        gap: 50px;
+        text-align: center;
+    }
+
+    .sobre-logo {
+        max-width: 260px;
+        padding: 36px;
+    }
+
+    .sobre-texto blockquote {
+        border-left: none;
+        padding-left: 0;
+    }
+
+    .fe-card {
+        padding: 40px 28px;
+    }
+}
+
+@media (max-width: 600px) {
+    .destaques-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.sobre-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+@media (max-width: 820px) {
+    .sobre-botoes {
+        justify-content: center;
     }
 }

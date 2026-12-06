@@ -1,0 +1,48 @@
+{
+  "produtos": [
+    {
+      "nome": "Nossa Senhora Aparecida",
+      "categoria": "Casamento",
+      "descricao": "Porta-aliança com pérolas e renda, 25 cm.",
+      "foto": "/img/produtos/nossa-senhora-aparecida-casamento.jpg",
+      "preco": 80.0,
+      "sob_consulta": false,
+      "selo": "",
+      "destaque": true,
+      "disponivel": true
+    },
+    {
+      "nome": "Terço personalizado",
+      "categoria": "Terços",
+      "descricao": "Contas e letras com a frase ou o nome que você escolher, nas cores que preferir.",
+      "foto": "/img/produtos/terco-personalizado.jpg",
+      "preco": null,
+      "sob_consulta": true,
+      "selo": "Personalizável",
+      "destaque": true,
+      "disponivel": true
+    },
+    {
+      "nome": "Terço de São Miguel Arcanjo",
+      "categoria": "Terços",
+      "descricao": "Terço artesanal com detalhes em pedra.",
+      "foto": "",
+      "preco": 50.0,
+      "sob_consulta": false,
+      "selo": "",
+      "destaque": false,
+      "disponivel": true
+    },
+    {
+      "nome": "Imagem de Santo Expedito",
+      "categoria": "Imagens Sacras",
+      "descricao": "Imagem em resina com 15 cm de altura.",
+      "foto": "",
+      "preco": 70.0,
+      "sob_consulta": false,
+      "selo": "",
+      "destaque": false,
+      "disponivel": true
+    }
+  ]
+}

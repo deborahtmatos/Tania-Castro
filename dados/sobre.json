@@ -1,0 +1,17 @@
+{
+  "titulo": "Tânia Castro",
+  "subtitulo": "Artesanato católico feito à mão com fé e amor.",
+  "foto": "/img/produtos/nossa-senhora-aparecida-casamento.jpg",
+  "texto": "Tânia Castro é artesã de produtos religiosos, com paixão por criar peças que inspiram e levam fé às pessoas.\n\nFeito à mão com amor, seu trabalho é um reflexo da devoção e da cultura católica: terços personalizados, imagens de santos decoradas e lembranças para casamentos, batizados e outros momentos especiais.\n\nBaseada em Belo Horizonte e Bonfim, MG, ela busca trazer um toque espiritual para cada lar.",
+  "frase": "Acesse, divulgue, evangelize.",
+  "galeria": [
+    {
+      "foto": "/img/produtos/nossa-senhora-aparecida-casamento.jpg",
+      "legenda": "Nossa Senhora Aparecida porta-aliança"
+    },
+    {
+      "foto": "/img/produtos/terco-personalizado.jpg",
+      "legenda": "Terço personalizado"
+    }
+  ]
+}

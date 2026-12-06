@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | Tânia Castro Artesanatos</title>
+    <meta name="description" content="Catálogo de artesanatos católicos de Tânia Castro: peças de casamento, terços personalizados e imagens sacras. Faça seu pedido pelo WhatsApp.">
+    <meta name="theme-color" content="#FBF7F0">
+    <link rel="icon" href="../Tania_Castro_Artesanatos_1.png">
+
+    <link rel="preload" href="../vendor/fonts/cormorant-garamond-normal-1.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../vendor/fonts/fonts.css">
+    <link rel="stylesheet" href="../vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="../estilo.css">
+    <link rel="stylesheet" href="catalogo.css">
+    <script src="../site.js" defer></script>
+    <script src="catalogo.js" defer></script>
+</head>
+
+<body>
+
+    <header class="topo">
+        <div class="container">
+            <a href="../index.html" class="logo-link" aria-label="Página inicial">
+                <img src="../Tania_Castro_Artesanatos_1.png" alt="Tânia Castro Artesanatos" class="logo" width="404" height="240">
+            </a>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+            <nav aria-label="Menu principal">
+                <ul class="nav-links">
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+                    <li><a href="../oracoes.html">Orações</a></li>
+                    <li><a href="../santododia.html">Santo do Dia</a></li>
+                    <li><a href="../sobre.html">Sobre</a></li>
+                    <li class="nav-cta"><a href="https://wa.me/5531995316594?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Encomendar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner-pagina">
+            <div class="container">
+                <span class="sobretitulo">Feito à mão com fé</span>
+                <h1>Catálogo</h1>
+                <p>Gostou de alguma peça? Clique em "Pedir pelo WhatsApp" e fale direto com a Tânia.
+                    Todas podem ser personalizadas.</p>
+            </div>
+        </section>
+
+        <!-- Filtro de categorias (montado pelo catalogo.js a partir de dados/produtos.json) -->
+        <nav class="categorias" aria-label="Filtrar por categoria">
+            <div class="container categorias-lista" id="filtros"></div>
+        </nav>
+
+        <!-- Produtos (montados pelo catalogo.js) -->
+        <div id="catalogo" aria-live="polite">
+            <p class="catalogo-aviso">Carregando peças...</p>
+        </div>
+        <noscript>
+            <p class="catalogo-aviso">Para ver o catálogo, ative o JavaScript do navegador ou
+                <a href="https://wa.me/5531995316594">fale com a Tânia pelo WhatsApp</a>.</p>
+        </noscript>
+
+        <!-- Chamada final -->
+        <section class="secao secao-alt">
+            <div class="container chamada-final revelar">
+                <div class="ornamento"><i class="fas fa-cross"></i></div>
+                <h2>Não encontrou o que procurava?</h2>
+                <p>A Tânia cria peças sob encomenda para batizados, casamentos, primeira comunhão e presentes especiais.</p>
+                <a href="https://wa.me/5531995316594?text=Ol%C3%A1!%20Gostaria%20de%20uma%20pe%C3%A7a%20sob%20encomenda."
+                    target="_blank" rel="noopener" class="btn btn-primario"><i class="fab fa-whatsapp"></i>Fazer uma encomenda</a>
+            </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/5531995316594?text=Ol%C3%A1!%20Vi%20o%20cat%C3%A1logo%20e%20gostaria%20de%20saber%20mais."
+        target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Foto ampliada -->
+    <dialog class="ampliada" id="ampliada" aria-labelledby="ampliada-nome">
+        <button type="button" class="ampliada-fechar" id="ampliada-fechar" aria-label="Fechar"><i class="fas fa-xmark"></i></button>
+        <div class="ampliada-conteudo">
+            <div class="ampliada-foto"><img id="ampliada-img" src="" alt=""></div>
+            <div class="ampliada-info">
+                <span class="destaque-categoria" id="ampliada-categoria"></span>
+                <h2 id="ampliada-nome"></h2>
+                <p id="ampliada-descricao"></p>
+                <p class="preco" id="ampliada-preco"></p>
+                <a href="#" target="_blank" rel="noopener" class="btn btn-whatsapp" id="ampliada-pedir"><i class="fab fa-whatsapp"></i>Pedir pelo WhatsApp</a>
+            </div>
+        </div>
+    </dialog>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-marca">
+                    <img src="../Tania_Castro_Artesanatos_1.png" alt="Tânia Castro Artesanatos" class="logo-rodape" loading="lazy" width="404" height="240">
+                    <p>Artesanato católico feito à mão com fé e amor, em Belo Horizonte e Bonfim - MG.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegue</h4>
+                    <ul>
+                        <li><a href="../index.html">Início</a></li>
+                        <li><a href="catalogo.html">Catálogo</a></li>
+                        <li><a href="../oracoes.html">Orações</a></li>
+                        <li><a href="../santododia.html">Santo do Dia</a></li>
+                        <li><a href="../sobre.html">Sobre a Tânia</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:taniacastrobh@gmail.com">taniacastrobh@gmail.com</a></p>
+                    <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/5531995316594" target="_blank" rel="noopener">(31) 99531-6594</a></p>
+                    <p><i class="fas fa-location-dot"></i> BH e Bonfim - MG</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes sociais</h4>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/taniacastroartesanatos/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/tania.castro.9256" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://wa.me/5531995316594" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="ano-atual">2026</span> Tânia Castro Artesanatos · Acesse, divulgue, evangelize</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

@@ -4,103 +4,252 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Artesanatos Católicos por Tania Castro</title>
-    <meta name="description"
-        content="Catálogo de artesanatos católicos, orações e santo do dia. Descubra o trabalho da artesã Tania Castro.">
+    <title>Tânia Castro Artesanatos | Artesanato Católico Feito à Mão</title>
+    <meta name="description" content="Artesanatos católicos feitos à mão por Tânia Castro em BH e Bonfim - MG: terços personalizados, imagens de santos, peças de casamento, orações e santo do dia.">
+    <meta name="theme-color" content="#FBF7F0">
+    <link rel="icon" href="Tania_Castro_Artesanatos_1.png">
 
-    <!-- Link para CSS externo -->
+    <link rel="preload" href="vendor/fonts/cormorant-garamond-normal-1.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="vendor/fonts/fonts.css">
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="estilo.css">
     <link rel="stylesheet" href="index.css">
-    <!-- Link para Fonte Awesome (para ícones de redes sociais) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="site.js" defer></script>
+    <script src="index.js" defer></script>
 </head>
 
 <body>
 
-    <header>
-        <div class="header-container">
-            <img src="Tania_Castro_Artesanatos_1.png" alt="Logo de Tania Castro Artesanatos" class="logo">
-            <h1>Artesanatos Católicos por Tania Castro</h1>
+    <header class="topo">
+        <div class="container">
+            <a href="index.html" class="logo-link" aria-label="Página inicial">
+                <img src="Tania_Castro_Artesanatos_1.png" alt="Tânia Castro Artesanatos" class="logo" width="404" height="240">
+            </a>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+            <nav aria-label="Menu principal">
+                <ul class="nav-links">
+                    <li><a href="index.html" aria-current="page">Início</a></li>
+                    <li><a href="Catalogo/catalogo.html">Catálogo</a></li>
+                    <li><a href="oracoes.html">Orações</a></li>
+                    <li><a href="santododia.html">Santo do Dia</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li class="nav-cta"><a href="https://wa.me/5531995316594?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Encomendar</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <nav>
-        <ul class="nav-links">
-            <li><a href="#home">Início</a></li>
-            <li><a href="catalogo.html">Catálogo de Produtos</a></li>
-            <li><a href="#oracoes">Orações</a></li>
-            <li><a href="#santo">Santo do Dia</a></li>
-        </ul>
-    </nav>
-
     <main>
-        <section id="home" class="highlight-section">
-            <h2>Bem-vindo(a)</h2>
-            <p>Tânia Castro | Artesanatos</p>
-            <p>💙 Artesã de produtos religiosos<br>💗 Feito à mão com amor<br>📍 BH e Bonfim, MG</p>
-            <p>Seja bem-vindo ao site de Tania Castro, onde você encontrará artesanatos únicos inspirados na fé católica,
-                além de orações e informações sobre o Santo do Dia.</p>
-        </section>
 
-        <section id="oracoes" role="contentinfo">
-            <h2>Orações</h2>
-            <p>Encontre aqui orações diárias para fortalecer sua fé e sua conexão com Deus. Atualizamos regularmente
-                para ajudá-lo(a) em sua jornada espiritual.</p>
-        </section>
+        <!-- ===== Destaque principal ===== -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-texto revelar">
+                    <span class="sobretitulo">Artesanato católico feito à mão</span>
+                    <h1>Peças que levam <em>fé e amor</em> para o seu lar</h1>
+                    <p class="hero-descricao">
+                        Terços personalizados, imagens de santos e lembranças de casamento criados
+                        um a um pela artesã Tânia Castro, com carinho e devoção.
+                    </p>
+                    <div class="hero-botoes">
+                        <a href="Catalogo/catalogo.html" class="btn btn-primario"><i class="fas fa-store"></i>Ver catálogo</a>
+                        <a href="https://wa.me/5531995316594?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20encomenda." target="_blank" rel="noopener" class="btn btn-secundario"><i class="fab fa-whatsapp"></i>Fazer encomenda</a>
+                    </div>
+                    <ul class="hero-selos">
+                        <li><i class="fas fa-hand-holding-heart"></i> Feito à mão</li>
+                        <li><i class="fas fa-pen-nib"></i> Personalizado</li>
+                        <li><i class="fas fa-location-dot"></i> BH e Bonfim - MG</li>
+                    </ul>
+                </div>
 
-        <section id="santo">
-            <h2>Santo do Dia</h2>
-            <p>Conheça o Santo do Dia e inspire-se com histórias de devoção e fé. Descubra mais sobre a vida dos santos e
-                como podemos aprender com seus exemplos.</p>
-            <a href="santododia.html" class="button">Ver Santo do Dia</a>
-        </section>
-
-        <section id="sobre">
-            <h2>Sobre Tânia Castro</h2>
-            <p>Tânia Castro é uma artesã de produtos religiosos, com paixão por criar peças que inspiram e levam fé às
-                pessoas. Feito à mão com amor, seu trabalho é um reflexo da devoção e da cultura católica. Baseada em
-                Belo Horizonte e Bonfim, MG, ela busca trazer um toque espiritual para cada lar.</p>
-        </section>
-    </main>
-
-    <footer>
-        <div class="footer-content">
-            <div class="footer-section links">
-                <ul>
-                    <li><a href="#home">Início</a></li>
-                    <li><a href="catalogo.html">Catálogo de Produtos</a></li>
-                    <li><a href="#oracoes">Orações</a></li>
-                    <li><a href="#santo">Santo do Dia</a></li>
-                </ul>
-            </div>
-            <div class="footer-section social">
-                <h4>Redes Sociais</h4>
-                <div class="social-icons">
-                    <a href="https://www.instagram.com/taniacastroartesanatos/" target="_blank"><i
-                            class="fab fa-instagram"></i></a>
-                    <a href="https://www.facebook.com/tania.castro.9256" target="_blank"><i
-                            class="fab fa-facebook-f"></i></a>
-                    <a href="https://wa.me/31995316594" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <div class="hero-imagem revelar">
+                    <div class="moldura-arco">
+                        <img src="img/produtos/nossa-senhora-aparecida-casamento.jpg" alt="Imagem de Nossa Senhora Aparecida decorada com pérolas, strass dourado e coração de renda" width="685" height="864">
+                    </div>
+                    <div class="hero-etiqueta">
+                        <i class="fas fa-ring"></i>
+                        <div>
+                            <strong>Nossa Senhora Aparecida</strong>
+                            <span>Porta-aliança para casamento</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="footer-section contact">
-                <h4>Contato</h4>
-                <p><i class="fas fa-envelope"></i> taniacastrobh@gmail.com</p>
-                <p><i class="fas fa-phone-alt"></i> (31) 99531-6594</p>
+        </section>
+
+        <!-- ===== Destaques ===== -->
+        <section class="secao" id="destaques">
+            <div class="container">
+                <div class="cabecalho-secao revelar">
+                    <div class="ornamento"><i class="fas fa-cross"></i></div>
+                    <h2>Peças em destaque</h2>
+                    <p>Cada peça é única e pode ser personalizada com cores, nomes e frases do seu jeito.</p>
+                </div>
+
+                <div class="destaques-grid" id="destaques-grid">
+                    <article class="destaque-card destaque-produto revelar">
+                        <a href="Catalogo/catalogo.html#casamento" class="destaque-foto">
+                            <img src="img/produtos/nossa-senhora-aparecida-casamento.jpg" alt="Nossa Senhora Aparecida porta-aliança com pérolas e renda" loading="lazy" width="685" height="864">
+                        </a>
+                        <div class="destaque-info">
+                            <span class="destaque-categoria">Casamento</span>
+                            <h3>Nossa Senhora Aparecida</h3>
+                            <p>Porta-aliança com pérolas e renda, 25 cm.</p>
+                            <div class="destaque-rodape">
+                                <span class="preco">R$ 80,00</span>
+                                <a href="Catalogo/catalogo.html#casamento" class="link-seta">Ver no catálogo <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="destaque-card destaque-produto revelar">
+                        <a href="Catalogo/catalogo.html#tercos" class="destaque-foto">
+                            <img src="img/produtos/terco-personalizado.jpg" alt="Terço rosa personalizado com letras formando 'Nossa Senhora rogai por nós'" loading="lazy" width="723" height="727">
+                        </a>
+                        <div class="destaque-info">
+                            <span class="destaque-categoria">Terços</span>
+                            <h3>Terço personalizado</h3>
+                            <p>Contas e letras com a frase ou o nome que você escolher.</p>
+                            <div class="destaque-rodape">
+                                <span class="preco preco-consulta">Sob consulta</span>
+                                <a href="Catalogo/catalogo.html#tercos" class="link-seta">Ver no catálogo <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="destaque-card destaque-encomenda revelar">
+                        <div class="destaque-encomenda-conteudo">
+                            <i class="fas fa-wand-magic-sparkles"></i>
+                            <h3>Tem uma ideia especial?</h3>
+                            <p>Batizado, primeira comunhão, casamento ou um presente para alguém querido: a Tânia cria a peça sob medida para você.</p>
+                            <a href="https://wa.me/5531995316594?text=Ol%C3%A1!%20Tenho%20uma%20ideia%20de%20pe%C3%A7a%20personalizada." target="_blank" rel="noopener" class="btn btn-whatsapp btn-pequeno"><i class="fab fa-whatsapp"></i>Conversar com a Tânia</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="centro revelar">
+                    <a href="Catalogo/catalogo.html" class="btn btn-secundario">Ver catálogo completo</a>
+                </div>
             </div>
-            <div class="footer-section newsletter">
-                <h4>Assine Nossa Newsletter</h4>
-                <form action="#" method="post">
-                    <input type="email" name="email" placeholder="Seu e-mail">
-                    <button type="submit">Assinar</button>
-                </form>
+        </section>
+
+        <!-- ===== Como encomendar ===== -->
+        <section class="secao secao-alt" id="como-encomendar">
+            <div class="container">
+                <div class="cabecalho-secao revelar">
+                    <span class="sobretitulo">Simples assim</span>
+                    <h2>Como encomendar</h2>
+                </div>
+
+                <ol class="passos">
+                    <li class="passo revelar">
+                        <span class="passo-icone"><i class="fas fa-magnifying-glass"></i></span>
+                        <h3>1. Escolha a peça</h3>
+                        <p>Veja o catálogo e escolha a peça, ou conte a sua ideia.</p>
+                    </li>
+                    <li class="passo revelar">
+                        <span class="passo-icone"><i class="fab fa-whatsapp"></i></span>
+                        <h3>2. Fale com a Tânia</h3>
+                        <p>Pelo WhatsApp, combine cores, nomes, prazo e entrega.</p>
+                    </li>
+                    <li class="passo revelar">
+                        <span class="passo-icone"><i class="fas fa-gift"></i></span>
+                        <h3>3. Receba com carinho</h3>
+                        <p>Sua peça é feita à mão e entregue com todo o cuidado.</p>
+                    </li>
+                </ol>
             </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2024 Tânia Castro | Acesse, divulgue, evangelize</p>
+        </section>
+
+        <!-- ===== Santo do Dia + Orações ===== -->
+        <section class="secao" id="fe">
+            <div class="container fe-grid">
+                <article class="fe-card fe-santo revelar" id="santo">
+                    <span class="sobretitulo">Santo do Dia</span>
+                    <p class="fe-data" id="santo-hoje-data">Hoje</p>
+                    <h2 id="santo-hoje-nome">Conheça o santo de hoje</h2>
+                    <p id="santo-hoje-texto">Inspire-se com histórias de fé e devoção e aprenda com o exemplo dos santos.</p>
+                    <a href="santododia.html" class="btn btn-primario btn-pequeno"><i class="fas fa-calendar-day"></i>Ver Santo do Dia</a>
+                </article>
+
+                <article class="fe-card fe-oracoes revelar" id="oracoes">
+                    <span class="sobretitulo">Orações</span>
+                    <i class="fas fa-dove fe-icone" aria-hidden="true"></i>
+                    <h2>Um momento de oração</h2>
+                    <p>Pai-Nosso, Ave-Maria, Salve-Rainha, Santo Anjo e outras orações tradicionais, além do
+                        passo a passo para rezar o Terço.</p>
+                    <a href="oracoes.html" class="btn btn-primario btn-pequeno"><i class="fas fa-book-open"></i>Ver orações</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== Sobre ===== -->
+        <section class="secao secao-alt" id="sobre">
+            <div class="container sobre-grid">
+                <div class="sobre-logo revelar">
+                    <img src="Tania%20Castro%20Artesanatos.png" alt="Logo Tânia Castro Artesanatos" loading="lazy" width="596" height="438">
+                </div>
+                <div class="sobre-texto revelar">
+                    <span class="sobretitulo">Sobre a artesã</span>
+                    <h2>Tânia Castro</h2>
+                    <p>Tânia Castro é artesã de produtos religiosos, com paixão por criar peças que inspiram e levam
+                        fé às pessoas. Feito à mão com amor, seu trabalho é um reflexo da devoção e da cultura
+                        católica.</p>
+                    <p>Baseada em Belo Horizonte e Bonfim, MG, ela busca trazer um toque espiritual para cada lar.</p>
+                    <blockquote>“Acesse, divulgue, evangelize.”</blockquote>
+                    <div class="sobre-botoes">
+                        <a href="sobre.html" class="btn btn-primario btn-pequeno"><i class="fas fa-heart"></i>Conheça a Tânia</a>
+                        <a href="https://www.instagram.com/taniacastroartesanatos/" target="_blank" rel="noopener" class="btn btn-secundario btn-pequeno"><i class="fab fa-instagram"></i>Siga no Instagram</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <a href="https://wa.me/5531995316594?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20seus%20artesanatos."
+        target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-marca">
+                    <img src="Tania_Castro_Artesanatos_1.png" alt="Tânia Castro Artesanatos" class="logo-rodape" loading="lazy" width="404" height="240">
+                    <p>Artesanato católico feito à mão com fé e amor, em Belo Horizonte e Bonfim - MG.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegue</h4>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="Catalogo/catalogo.html">Catálogo</a></li>
+                        <li><a href="oracoes.html">Orações</a></li>
+                        <li><a href="santododia.html">Santo do Dia</a></li>
+                        <li><a href="sobre.html">Sobre a Tânia</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:taniacastrobh@gmail.com">taniacastrobh@gmail.com</a></p>
+                    <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/5531995316594" target="_blank" rel="noopener">(31) 99531-6594</a></p>
+                    <p><i class="fas fa-location-dot"></i> BH e Bonfim - MG</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes sociais</h4>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/taniacastroartesanatos/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/tania.castro.9256" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://wa.me/5531995316594" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="ano-atual">2026</span> Tânia Castro Artesanatos · Acesse, divulgue, evangelize</p>
+            </div>
         </div>
     </footer>
 
-    <script src="index.js"></script>
 </body>
 
 </html>

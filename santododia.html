@@ -4,62 +4,121 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Santo do Dia</title>
+    <title>Santo do Dia | Tânia Castro Artesanatos</title>
+    <meta name="description" content="Conheça o santo do dia e a história de fé e devoção de cada santo da Igreja Católica.">
+    <meta name="theme-color" content="#FBF7F0">
+    <link rel="icon" href="Tania_Castro_Artesanatos_1.png">
+
+    <link rel="preload" href="vendor/fonts/cormorant-garamond-normal-1.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="vendor/fonts/fonts.css">
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="estilo.css">
     <link rel="stylesheet" href="santododia.css">
+    <script src="site.js" defer></script>
     <script src="santododia.js" defer></script>
-    <!-- Link para Fonte Awesome (para ícones de redes sociais) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 
 <body>
 
-    <header>
-        <div class="header-container">
-            <img src="Tania_Castro_Artesanatos_1.png" alt="Logo de Tania Castro Artesanatos" class="logo">
-            <h1>Santo do Dia</h1>
+    <header class="topo">
+        <div class="container">
+            <a href="index.html" class="logo-link" aria-label="Página inicial">
+                <img src="Tania_Castro_Artesanatos_1.png" alt="Tânia Castro Artesanatos" class="logo" width="404" height="240">
+            </a>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+            <nav aria-label="Menu principal">
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="Catalogo/catalogo.html">Catálogo</a></li>
+                    <li><a href="oracoes.html">Orações</a></li>
+                    <li><a href="santododia.html" aria-current="page">Santo do Dia</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li class="nav-cta"><a href="https://wa.me/5531995316594?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Encomendar</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <nav>
-        <ul class="nav-links">
-            <li><a href="index.html">Início</a></li>
-            <li><a href="artesanato.html">Artesanato</a></li>
-            <li><a href="oracoes.html">Orações</a></li>
-            <li><a href="santododia.html">Santo do Dia</a></li>
-        </ul>
-    </nav>
-
     <main>
-        <section id="calendario" class="highlight-section">
-            <h2>Santo do Dia</h2>
-            <label for="data">Escolha uma data:</label>
-            <input type="date" id="data" name="data">
+        <section class="banner-pagina">
+            <div class="container">
+                <span class="sobretitulo">Inspire-se na vida dos santos</span>
+                <h1>Santo do Dia</h1>
+                <p>Escolha uma data para conhecer quem a Igreja celebra nesse dia.</p>
+            </div>
         </section>
 
-        <section id="santo-info" class="santo-info-container">
-            <img id="santo-imagem" src="" alt="Imagem do Santo" class="santo-imagem">
-            <div class="santo-texto">
-                <h3 id="santo-nome" class="santo-title">Nome do Santo</h3>
-                <p id="santo-historia" class="santo-description">História do Santo...</p>
+        <section class="secao">
+            <div class="container">
+
+                <div class="seletor-data" role="group" aria-label="Escolher data">
+                    <button type="button" class="seta-dia" id="dia-anterior" aria-label="Dia anterior"><i class="fas fa-chevron-left"></i></button>
+                    <label for="data" class="visualmente-oculto">Data</label>
+                    <input type="date" id="data" name="data">
+                    <button type="button" class="seta-dia" id="dia-seguinte" aria-label="Dia seguinte"><i class="fas fa-chevron-right"></i></button>
+                    <button type="button" class="btn btn-secundario btn-pequeno" id="dia-hoje">Hoje</button>
+                </div>
+
+                <article id="santo-info" class="santo-card" aria-live="polite">
+                    <div class="santo-imagem-area" id="santo-imagem-area">
+                        <div class="moldura-arco">
+                            <img id="santo-imagem" src="" alt="" hidden>
+                            <div class="santo-sem-imagem" id="santo-sem-imagem">
+                                <i class="fas fa-cross"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="santo-texto">
+                        <p id="santo-data" class="santo-data"></p>
+                        <h2 id="santo-nome" class="santo-nome">Carregando...</h2>
+                        <div class="ornamento ornamento-esquerda"><i class="fas fa-cross"></i></div>
+                        <p id="santo-historia" class="santo-historia"></p>
+                    </div>
+                </article>
+
             </div>
         </section>
     </main>
 
+    <a href="https://wa.me/5531995316594?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20seus%20artesanatos."
+        target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
     <footer>
-        <div class="footer-container">
-            <p>&copy; 2024 Artesanatos Católicos por Tania Castro. Todos os direitos reservados.</p>
-            <p>Entre em contato: <a href="mailto:taniacastrobh@gmail.com">taniacastrobh@gmail.com</a></p>
-            <!-- Redes sociais -->
-            <div class="social-media">
-                <a href="https://www.instagram.com/taniacastroartesanatos/" target="_blank" class="social-icon">
-                    <i class="fab fa-instagram"></i>
-                </a>
-                <a href="https://www.facebook.com/tania.castro.9256" target="_blank" class="social-icon">
-                    <i class="fab fa-facebook-f"></i>
-                </a>
-                <a href="https://wa.me/31995316594" target="_blank" class="social-icon">
-                    <i class="fab fa-whatsapp"></i>
-                </a>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-marca">
+                    <img src="Tania_Castro_Artesanatos_1.png" alt="Tânia Castro Artesanatos" class="logo-rodape" loading="lazy" width="404" height="240">
+                    <p>Artesanato católico feito à mão com fé e amor, em Belo Horizonte e Bonfim - MG.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegue</h4>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="Catalogo/catalogo.html">Catálogo</a></li>
+                        <li><a href="oracoes.html">Orações</a></li>
+                        <li><a href="santododia.html">Santo do Dia</a></li>
+                        <li><a href="sobre.html">Sobre a Tânia</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:taniacastrobh@gmail.com">taniacastrobh@gmail.com</a></p>
+                    <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/5531995316594" target="_blank" rel="noopener">(31) 99531-6594</a></p>
+                    <p><i class="fas fa-location-dot"></i> BH e Bonfim - MG</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes sociais</h4>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/taniacastroartesanatos/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/tania.castro.9256" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://wa.me/5531995316594" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="ano-atual">2026</span> Tânia Castro Artesanatos · Acesse, divulgue, evangelize</p>
             </div>
         </div>
     </footer>

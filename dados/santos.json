@@ -1,0 +1,2566 @@
+{
+  "santos": [
+    {
+      "dia": 1,
+      "mes": 1,
+      "nome": "Santa Maria, Mãe de Deus",
+      "historia": "No primeiro dia do ano, a Igreja celebra a maternidade divina de Maria, que deu ao mundo Jesus, o Salvador. É também o Dia Mundial da Paz.",
+      "imagem": ""
+    },
+    {
+      "dia": 2,
+      "mes": 1,
+      "nome": "São Basílio Magno e São Gregório Nazianzeno",
+      "historia": "Bispos e doutores da Igreja do século IV, amigos inseparáveis desde os estudos. Defenderam com coragem a fé na Santíssima Trindade.",
+      "imagem": ""
+    },
+    {
+      "dia": 3,
+      "mes": 1,
+      "nome": "Santa Genoveva",
+      "historia": "Santa Genoveva é a padroeira de Paris e conhecida por sua vida de oração e caridade.",
+      "imagem": ""
+    },
+    {
+      "dia": 4,
+      "mes": 1,
+      "nome": "Santa Isabel Ana Seton",
+      "historia": "Viúva e mãe de cinco filhos, converteu-se ao catolicismo e fundou as Irmãs da Caridade de São José. Foi a primeira santa nascida nos Estados Unidos.",
+      "imagem": ""
+    },
+    {
+      "dia": 5,
+      "mes": 1,
+      "nome": "São João Neumann",
+      "historia": "Missionário redentorista e bispo de Filadélfia, dedicou-se aos imigrantes e organizou a rede de escolas católicas paroquiais nos Estados Unidos.",
+      "imagem": ""
+    },
+    {
+      "dia": 6,
+      "mes": 1,
+      "nome": "Santos Reis (Epifania do Senhor)",
+      "historia": "Celebra a manifestação de Jesus aos magos do Oriente, que vieram adorá-lo com ouro, incenso e mirra. Em Minas, é dia de Folia de Reis.",
+      "imagem": ""
+    },
+    {
+      "dia": 7,
+      "mes": 1,
+      "nome": "São Raimundo de Peñafort",
+      "historia": "Sacerdote dominicano e grande conhecedor do Direito da Igreja. Foi mestre geral da Ordem e conselheiro de papas e reis.",
+      "imagem": ""
+    },
+    {
+      "dia": 8,
+      "mes": 1,
+      "nome": "São Severino do Nórico",
+      "historia": "Monge do século V que evangelizou a região da atual Áustria. Durante as invasões bárbaras, protegeu os pobres e organizou a ajuda aos necessitados.",
+      "imagem": ""
+    },
+    {
+      "dia": 9,
+      "mes": 1,
+      "nome": "Santo Adriano de Cantuária",
+      "historia": "Abade nascido na África, foi enviado à Inglaterra no século VII, onde dirigiu uma escola que formou muitos santos e sábios.",
+      "imagem": ""
+    },
+    {
+      "dia": 10,
+      "mes": 1,
+      "nome": "São Gregório de Nissa",
+      "historia": "Bispo do século IV e irmão de São Basílio. Grande teólogo e místico, escreveu sobre a vida espiritual como um caminho sem fim rumo a Deus.",
+      "imagem": ""
+    },
+    {
+      "dia": 11,
+      "mes": 1,
+      "nome": "São Teodósio, o Cenobiarca",
+      "historia": "Monge da Palestina no século V, organizou a vida em comunidade de milhares de monges e fundou hospedarias para pobres e doentes.",
+      "imagem": ""
+    },
+    {
+      "dia": 12,
+      "mes": 1,
+      "nome": "Santa Margarida Bourgeoys",
+      "historia": "Missionária francesa no Canadá, fundou a Congregação de Notre-Dame e dedicou a vida à educação de meninas e famílias pobres.",
+      "imagem": ""
+    },
+    {
+      "dia": 13,
+      "mes": 1,
+      "nome": "Santo Hilário de Poitiers",
+      "historia": "Bispo e doutor da Igreja no século IV, defendeu a divindade de Cristo contra o arianismo, mesmo sendo exilado por isso.",
+      "imagem": ""
+    },
+    {
+      "dia": 14,
+      "mes": 1,
+      "nome": "São Félix de Nola",
+      "historia": "Sacerdote do século III que sofreu prisão e torturas durante as perseguições. Libertado, viveu com simplicidade e distribuiu tudo aos pobres.",
+      "imagem": ""
+    },
+    {
+      "dia": 15,
+      "mes": 1,
+      "nome": "Santo Amaro",
+      "historia": "Discípulo querido de São Bento, conhecido pela obediência e pela fé. É muito venerado no Brasil, onde dá nome a cidades e paróquias.",
+      "imagem": ""
+    },
+    {
+      "dia": 16,
+      "mes": 1,
+      "nome": "São Berardo e companheiros, mártires",
+      "historia": "Frades franciscanos enviados por São Francisco para anunciar o Evangelho no Marrocos, onde deram a vida pela fé em 1220.",
+      "imagem": ""
+    },
+    {
+      "dia": 17,
+      "mes": 1,
+      "nome": "Santo Antão, abade",
+      "historia": "Deixou tudo para viver no deserto do Egito em oração e penitência. É considerado o pai dos monges e o modelo da vida eremítica.",
+      "imagem": ""
+    },
+    {
+      "dia": 18,
+      "mes": 1,
+      "nome": "Santa Margarida da Hungria",
+      "historia": "Princesa que escolheu a vida religiosa entre as dominicanas. Viveu em grande humildade, servindo as irmãs nos trabalhos mais simples.",
+      "imagem": ""
+    },
+    {
+      "dia": 19,
+      "mes": 1,
+      "nome": "Santos Mário, Marta e filhos, mártires",
+      "historia": "Família persa que foi a Roma em peregrinação no século III. Ao ajudar os cristãos perseguidos, foram presos e martirizados juntos.",
+      "imagem": ""
+    },
+    {
+      "dia": 20,
+      "mes": 1,
+      "nome": "São Sebastião",
+      "historia": "Soldado romano que se manteve fiel a Cristo até o martírio. É invocado contra a fome, a peste e a guerra, e é padroeiro do Rio de Janeiro.",
+      "imagem": ""
+    },
+    {
+      "dia": 21,
+      "mes": 1,
+      "nome": "Santa Inês",
+      "historia": "Jovem romana de cerca de 13 anos que preferiu morrer a renunciar à fé e à sua consagração a Cristo. É padroeira das jovens.",
+      "imagem": ""
+    },
+    {
+      "dia": 22,
+      "mes": 1,
+      "nome": "São Vicente, diácono e mártir",
+      "historia": "Diácono de Saragoça, na Espanha, sofreu terríveis torturas no século IV sem jamais negar a fé. É um dos mártires mais venerados da Península Ibérica.",
+      "imagem": ""
+    },
+    {
+      "dia": 23,
+      "mes": 1,
+      "nome": "Santo Ildefonso",
+      "historia": "Arcebispo de Toledo no século VII, foi grande devoto de Nossa Senhora e escreveu em defesa da sua virgindade perpétua.",
+      "imagem": ""
+    },
+    {
+      "dia": 24,
+      "mes": 1,
+      "nome": "São Francisco de Sales",
+      "historia": "Bispo de Genebra e doutor da Igreja, ensinou que a santidade é possível para todos. É padroeiro dos jornalistas e escritores.",
+      "imagem": ""
+    },
+    {
+      "dia": 25,
+      "mes": 1,
+      "nome": "Conversão de São Paulo",
+      "historia": "Celebra o encontro de Saulo com Cristo no caminho de Damasco, que transformou o perseguidor dos cristãos no grande apóstolo dos povos.",
+      "imagem": ""
+    },
+    {
+      "dia": 26,
+      "mes": 1,
+      "nome": "São Timóteo e São Tito",
+      "historia": "Discípulos e companheiros de São Paulo, que os chamava de filhos. Foram bispos de Éfeso e de Creta e receberam dele cartas que estão na Bíblia.",
+      "imagem": ""
+    },
+    {
+      "dia": 27,
+      "mes": 1,
+      "nome": "Santa Ângela Merici",
+      "historia": "Fundou a Companhia de Santa Úrsula, as Ursulinas, dedicada à educação cristã das meninas, numa época em que poucas tinham acesso ao estudo.",
+      "imagem": ""
+    },
+    {
+      "dia": 28,
+      "mes": 1,
+      "nome": "São Tomás de Aquino",
+      "historia": "Frade dominicano e um dos maiores teólogos da Igreja. Uniu fé e razão em obras como a Suma Teológica. É padroeiro dos estudantes.",
+      "imagem": ""
+    },
+    {
+      "dia": 29,
+      "mes": 1,
+      "nome": "São Gildas, o Sábio",
+      "historia": "Monge britânico do século VI, pregador e escritor, que chamou seu povo à conversão e fundou um mosteiro na Bretanha.",
+      "imagem": ""
+    },
+    {
+      "dia": 30,
+      "mes": 1,
+      "nome": "Santa Jacinta Mariscotti",
+      "historia": "Depois de uma juventude vaidosa, converteu-se de verdade e passou a viver em penitência, fundando obras de caridade para idosos e doentes.",
+      "imagem": ""
+    },
+    {
+      "dia": 31,
+      "mes": 1,
+      "nome": "São João Bosco",
+      "historia": "Sacerdote italiano que dedicou a vida aos jovens pobres, educando com alegria, razão e fé. Fundou os Salesianos e é padroeiro da juventude.",
+      "imagem": ""
+    },
+    {
+      "dia": 1,
+      "mes": 2,
+      "nome": "Santa Brígida da Irlanda",
+      "historia": "Abadessa de Kildare no século VI, conhecida pela generosidade com os pobres. É, com São Patrício, padroeira da Irlanda.",
+      "imagem": ""
+    },
+    {
+      "dia": 2,
+      "mes": 2,
+      "nome": "Apresentação do Senhor (Nossa Senhora das Candeias)",
+      "historia": "Maria e José apresentam o Menino Jesus no Templo, onde o velho Simeão o reconhece como luz das nações. É dia da bênção das velas.",
+      "imagem": ""
+    },
+    {
+      "dia": 3,
+      "mes": 2,
+      "nome": "São Brás",
+      "historia": "Bispo e mártir da Armênia, salvou um menino que se engasgava com uma espinha. Por isso, neste dia se faz a bênção das gargantas.",
+      "imagem": ""
+    },
+    {
+      "dia": 4,
+      "mes": 2,
+      "nome": "Santa Joana de Valois",
+      "historia": "Rainha da França rejeitada pelo marido, respondeu com perdão e fé. Fundou a Ordem da Anunciação, dedicada a imitar as virtudes de Maria.",
+      "imagem": ""
+    },
+    {
+      "dia": 5,
+      "mes": 2,
+      "nome": "Santa Águeda",
+      "historia": "Jovem siciliana que consagrou a vida a Cristo e foi martirizada no século III. É invocada contra incêndios e doenças do seio.",
+      "imagem": ""
+    },
+    {
+      "dia": 6,
+      "mes": 2,
+      "nome": "São Paulo Miki e companheiros",
+      "historia": "Jesuíta japonês crucificado em Nagasaki em 1597 com outros 25 cristãos. Da cruz, perdoou seus algozes e anunciou o Evangelho.",
+      "imagem": ""
+    },
+    {
+      "dia": 7,
+      "mes": 2,
+      "nome": "São Ricardo, o Peregrino",
+      "historia": "Rei saxão do século VIII que deixou tudo para peregrinar a Roma com os filhos. Foi pai de São Vilibaldo e Santa Valburga.",
+      "imagem": ""
+    },
+    {
+      "dia": 8,
+      "mes": 2,
+      "nome": "Santa Josefina Bakhita",
+      "historia": "Sudanesa sequestrada e vendida como escrava ainda criança. Livre, tornou-se religiosa canossiana e testemunhou a bondade de Deus. É padroeira das vítimas do tráfico humano.",
+      "imagem": ""
+    },
+    {
+      "dia": 9,
+      "mes": 2,
+      "nome": "Santa Apolônia",
+      "historia": "Virgem de Alexandria que teve os dentes quebrados por se recusar a negar a fé, no século III. É padroeira dos dentistas.",
+      "imagem": ""
+    },
+    {
+      "dia": 10,
+      "mes": 2,
+      "nome": "Santa Escolástica",
+      "historia": "Irmã gêmea de São Bento, fundou o ramo feminino da vida beneditina. Ensinou que o amor pode mais do que as regras.",
+      "imagem": ""
+    },
+    {
+      "dia": 11,
+      "mes": 2,
+      "nome": "Nossa Senhora de Lourdes",
+      "historia": "Em 1858, Nossa Senhora apareceu à jovem Bernadete em Lourdes, na França, apresentando-se como a Imaculada Conceição. É o Dia Mundial do Enfermo.",
+      "imagem": ""
+    },
+    {
+      "dia": 12,
+      "mes": 2,
+      "nome": "Santa Eulália de Barcelona",
+      "historia": "Jovem mártir da Espanha no início do século IV, que enfrentou com coragem os perseguidores. É padroeira de Barcelona.",
+      "imagem": ""
+    },
+    {
+      "dia": 13,
+      "mes": 2,
+      "nome": "Santa Catarina de Ricci",
+      "historia": "Religiosa dominicana italiana, mística e conselheira de muitos, conhecida por meditar profundamente a Paixão de Cristo.",
+      "imagem": ""
+    },
+    {
+      "dia": 14,
+      "mes": 2,
+      "nome": "São Cirilo e São Metódio",
+      "historia": "Irmãos missionários que evangelizaram os povos eslavos no século IX, criando um alfabeto para traduzir a Bíblia. São padroeiros da Europa.",
+      "imagem": ""
+    },
+    {
+      "dia": 15,
+      "mes": 2,
+      "nome": "São Cláudio de La Colombière",
+      "historia": "Jesuíta francês, confessor de Santa Margarida Maria Alacoque, ajudou a difundir a devoção ao Sagrado Coração de Jesus.",
+      "imagem": ""
+    },
+    {
+      "dia": 16,
+      "mes": 2,
+      "nome": "Santa Juliana de Nicomédia",
+      "historia": "Jovem cristã do século IV que recusou um casamento que a obrigaria a abandonar a fé, e foi martirizada por isso.",
+      "imagem": ""
+    },
+    {
+      "dia": 17,
+      "mes": 2,
+      "nome": "Sete Santos Fundadores dos Servitas",
+      "historia": "Sete comerciantes de Florença que, no século XIII, deixaram tudo para viver em oração e fundaram a Ordem dos Servos de Maria.",
+      "imagem": ""
+    },
+    {
+      "dia": 18,
+      "mes": 2,
+      "nome": "São Simeão de Jerusalém",
+      "historia": "Parente de Jesus e bispo de Jerusalém depois de São Tiago, foi crucificado pela fé já em idade muito avançada, no início do século II.",
+      "imagem": ""
+    },
+    {
+      "dia": 19,
+      "mes": 2,
+      "nome": "São Conrado de Placência",
+      "historia": "Nobre italiano que, após causar um incêndio por acidente, reparou o dano, tornou-se eremita franciscano e viveu em oração e penitência.",
+      "imagem": ""
+    },
+    {
+      "dia": 20,
+      "mes": 2,
+      "nome": "São Francisco e Santa Jacinta Marto",
+      "historia": "Irmãos pastorinhos que, com Lúcia, viram Nossa Senhora em Fátima em 1917. Viveram a oração e o sacrifício pela conversão dos pecadores.",
+      "imagem": ""
+    },
+    {
+      "dia": 21,
+      "mes": 2,
+      "nome": "São Pedro Damião",
+      "historia": "Monge e cardeal do século XI, doutor da Igreja, trabalhou incansavelmente pela reforma e pela santidade do clero.",
+      "imagem": ""
+    },
+    {
+      "dia": 22,
+      "mes": 2,
+      "nome": "Cátedra de São Pedro",
+      "historia": "Celebra a missão confiada por Jesus a Pedro de guiar e confirmar a Igreja na fé, continuada pelos papas.",
+      "imagem": ""
+    },
+    {
+      "dia": 23,
+      "mes": 2,
+      "nome": "São Policarpo",
+      "historia": "Bispo de Esmirna e discípulo do apóstolo João, foi queimado vivo aos 86 anos por não renegar Cristo, no século II.",
+      "imagem": ""
+    },
+    {
+      "dia": 24,
+      "mes": 2,
+      "nome": "Santo Etelberto de Kent",
+      "historia": "Rei inglês que acolheu Santo Agostinho de Cantuária, converteu-se ao cristianismo e ajudou a evangelizar seu povo, no século VII.",
+      "imagem": ""
+    },
+    {
+      "dia": 25,
+      "mes": 2,
+      "nome": "Santa Valburga",
+      "historia": "Monja inglesa que partiu como missionária para a Alemanha no século VIII e foi abadessa em Heidenheim.",
+      "imagem": ""
+    },
+    {
+      "dia": 26,
+      "mes": 2,
+      "nome": "São Porfírio de Gaza",
+      "historia": "Bispo de Gaza no século V, viveu na pobreza e dedicou-se à evangelização e ao cuidado dos necessitados.",
+      "imagem": ""
+    },
+    {
+      "dia": 27,
+      "mes": 2,
+      "nome": "São Gabriel de Nossa Senhora das Dores",
+      "historia": "Jovem italiano alegre que se tornou religioso passionista. Morreu aos 24 anos, com grande amor a Nossa Senhora das Dores. É padroeiro da juventude católica italiana.",
+      "imagem": ""
+    },
+    {
+      "dia": 28,
+      "mes": 2,
+      "nome": "São Romão e São Lupicino",
+      "historia": "Irmãos que viveram como eremitas nas montanhas do Jura, no século V, e fundaram mosteiros que atraíram muitos discípulos.",
+      "imagem": ""
+    },
+    {
+      "dia": 29,
+      "mes": 2,
+      "nome": "São Osvaldo de Worcester",
+      "historia": "Monge beneditino e bispo inglês do século X, reformou mosteiros e lavava diariamente os pés de pobres, imitando Jesus.",
+      "imagem": ""
+    },
+    {
+      "dia": 1,
+      "mes": 3,
+      "nome": "São Davi de Gales",
+      "historia": "Bispo e monge do século VI, fundou mosteiros de vida simples e austera. É o padroeiro do País de Gales.",
+      "imagem": ""
+    },
+    {
+      "dia": 2,
+      "mes": 3,
+      "nome": "Santa Inês de Praga",
+      "historia": "Princesa da Boêmia que recusou casamentos reais para seguir Santa Clara. Fundou um hospital e um mosteiro de clarissas em Praga.",
+      "imagem": ""
+    },
+    {
+      "dia": 3,
+      "mes": 3,
+      "nome": "Santa Catarina Drexel",
+      "historia": "Herdeira de uma grande fortuna nos Estados Unidos, doou tudo para fundar escolas para indígenas e afro-americanos.",
+      "imagem": ""
+    },
+    {
+      "dia": 4,
+      "mes": 3,
+      "nome": "São Casimiro",
+      "historia": "Príncipe da Polônia que viveu com pureza, oração e caridade em meio à corte. Morreu jovem, aos 25 anos. É padroeiro da Polônia e da Lituânia.",
+      "imagem": ""
+    },
+    {
+      "dia": 5,
+      "mes": 3,
+      "nome": "São João José da Cruz",
+      "historia": "Frade franciscano italiano conhecido pela austeridade, humildade e pelos dons de profecia e cura.",
+      "imagem": ""
+    },
+    {
+      "dia": 6,
+      "mes": 3,
+      "nome": "Santa Coleta",
+      "historia": "Religiosa francesa que reformou a Ordem de Santa Clara, devolvendo-lhe a pobreza e a simplicidade das origens.",
+      "imagem": ""
+    },
+    {
+      "dia": 7,
+      "mes": 3,
+      "nome": "Santa Perpétua e Santa Felicidade",
+      "historia": "Uma jovem mãe nobre e sua escrava, que se tornaram irmãs na fé e foram martirizadas juntas em Cartago, no ano 203.",
+      "imagem": ""
+    },
+    {
+      "dia": 8,
+      "mes": 3,
+      "nome": "São João de Deus",
+      "historia": "Português que, após uma profunda conversão, dedicou-se aos doentes e pobres em Granada. Fundou a Ordem Hospitaleira. É padroeiro dos hospitais.",
+      "imagem": ""
+    },
+    {
+      "dia": 9,
+      "mes": 3,
+      "nome": "Santa Francisca Romana",
+      "historia": "Esposa e mãe dedicada em Roma, cuidou dos pobres e doentes e fundou uma comunidade de mulheres para servir à caridade.",
+      "imagem": ""
+    },
+    {
+      "dia": 10,
+      "mes": 3,
+      "nome": "São João Ogilvie",
+      "historia": "Jesuíta escocês que exerceu o ministério às escondidas durante a perseguição aos católicos e foi martirizado em 1615.",
+      "imagem": ""
+    },
+    {
+      "dia": 11,
+      "mes": 3,
+      "nome": "São Eulógio de Córdoba",
+      "historia": "Sacerdote espanhol do século IX que animou os cristãos perseguidos sob o domínio mouro e acabou martirizado.",
+      "imagem": ""
+    },
+    {
+      "dia": 12,
+      "mes": 3,
+      "nome": "São Luís Orione",
+      "historia": "Sacerdote italiano, fundou a Pequena Obra da Divina Providência para acolher os mais pobres, órfãos e abandonados.",
+      "imagem": ""
+    },
+    {
+      "dia": 13,
+      "mes": 3,
+      "nome": "Santa Eufrásia",
+      "historia": "Jovem de família nobre que viveu num mosteiro do Egito, no século V, destacando-se pela humildade e pela oração.",
+      "imagem": ""
+    },
+    {
+      "dia": 14,
+      "mes": 3,
+      "nome": "Santa Matilde",
+      "historia": "Rainha da Germânia no século X, ficou conhecida pela generosidade com os pobres e pela fundação de mosteiros.",
+      "imagem": ""
+    },
+    {
+      "dia": 15,
+      "mes": 3,
+      "nome": "Santa Luísa de Marillac",
+      "historia": "Com São Vicente de Paulo, fundou as Filhas da Caridade, dedicadas ao serviço dos pobres. É padroeira dos assistentes sociais.",
+      "imagem": ""
+    },
+    {
+      "dia": 16,
+      "mes": 3,
+      "nome": "São Heriberto de Colônia",
+      "historia": "Arcebispo de Colônia no século XI, era conhecido pela caridade com os pobres e pela vida de oração.",
+      "imagem": ""
+    },
+    {
+      "dia": 17,
+      "mes": 3,
+      "nome": "São Patrício",
+      "historia": "Levado como escravo para a Irlanda na juventude, voltou como bispo missionário e evangelizou toda a ilha. É o padroeiro da Irlanda.",
+      "imagem": ""
+    },
+    {
+      "dia": 18,
+      "mes": 3,
+      "nome": "São Cirilo de Jerusalém",
+      "historia": "Bispo e doutor da Igreja no século IV, ficou conhecido pelas catequeses que preparavam os adultos para o Batismo.",
+      "imagem": ""
+    },
+    {
+      "dia": 19,
+      "mes": 3,
+      "nome": "São José",
+      "historia": "Esposo de Maria e pai adotivo de Jesus, homem justo e trabalhador que cuidou da Sagrada Família. É padroeiro da Igreja e das famílias.",
+      "imagem": ""
+    },
+    {
+      "dia": 20,
+      "mes": 3,
+      "nome": "São Cutberto",
+      "historia": "Monge e bispo de Lindisfarne, na Inglaterra, no século VII. Amado pelo povo, era conhecido pela bondade e pelos milagres.",
+      "imagem": ""
+    },
+    {
+      "dia": 21,
+      "mes": 3,
+      "nome": "São Nicolau de Flüe",
+      "historia": "Agricultor suíço, pai de dez filhos, que se tornou eremita. Seus conselhos evitaram uma guerra civil. É padroeiro da Suíça.",
+      "imagem": ""
+    },
+    {
+      "dia": 22,
+      "mes": 3,
+      "nome": "Santa Lea",
+      "historia": "Viúva romana do século IV que, aconselhada por São Jerônimo, dedicou a vida à oração e ao serviço numa comunidade de mulheres.",
+      "imagem": ""
+    },
+    {
+      "dia": 23,
+      "mes": 3,
+      "nome": "São Turíbio de Mogrovejo",
+      "historia": "Arcebispo de Lima, no Peru, percorreu a pé seu enorme território para evangelizar e defender os povos indígenas.",
+      "imagem": ""
+    },
+    {
+      "dia": 24,
+      "mes": 3,
+      "nome": "Santo Óscar Romero",
+      "historia": "Arcebispo de San Salvador que defendeu os pobres e denunciou a violência. Foi assassinado enquanto celebrava a missa, em 1980.",
+      "imagem": ""
+    },
+    {
+      "dia": 25,
+      "mes": 3,
+      "nome": "Anunciação do Senhor",
+      "historia": "O anjo Gabriel anuncia a Maria que ela será a mãe do Filho de Deus, e ela responde: \"Eis aqui a serva do Senhor\".",
+      "imagem": ""
+    },
+    {
+      "dia": 26,
+      "mes": 3,
+      "nome": "São Ludgero",
+      "historia": "Missionário e primeiro bispo de Münster, na Alemanha, no século IX. Evangelizou o povo saxão com paciência e mansidão.",
+      "imagem": ""
+    },
+    {
+      "dia": 27,
+      "mes": 3,
+      "nome": "São Ruperto de Salzburgo",
+      "historia": "Bispo missionário do século VIII que evangelizou a região da atual Áustria e fundou a cidade de Salzburgo.",
+      "imagem": ""
+    },
+    {
+      "dia": 28,
+      "mes": 3,
+      "nome": "São Guntrano",
+      "historia": "Rei da Borgonha no século VI que, após uma juventude violenta, converteu-se e passou a governar com justiça e caridade.",
+      "imagem": ""
+    },
+    {
+      "dia": 29,
+      "mes": 3,
+      "nome": "São Bertoldo",
+      "historia": "Considerado um dos primeiros organizadores da Ordem do Carmo, viveu em oração no Monte Carmelo, no século XII.",
+      "imagem": ""
+    },
+    {
+      "dia": 30,
+      "mes": 3,
+      "nome": "São João Clímaco",
+      "historia": "Monge do Monte Sinai no século VII, escreveu a \"Escada do Paraíso\", um guia espiritual para subir até Deus degrau por degrau.",
+      "imagem": ""
+    },
+    {
+      "dia": 31,
+      "mes": 3,
+      "nome": "São Benjamim, diácono e mártir",
+      "historia": "Diácono da Pérsia que, no século V, continuou a anunciar o Evangelho mesmo proibido, e por isso foi martirizado.",
+      "imagem": ""
+    },
+    {
+      "dia": 1,
+      "mes": 4,
+      "nome": "São Hugo de Grenoble",
+      "historia": "Bispo de Grenoble no século XII, reformou a diocese e ajudou São Bruno a fundar a Ordem dos Cartuxos.",
+      "imagem": ""
+    },
+    {
+      "dia": 2,
+      "mes": 4,
+      "nome": "São Francisco de Paula",
+      "historia": "Eremita italiano que fundou a Ordem dos Mínimos, vivendo em grande humildade e penitência. É padroeiro dos marinheiros.",
+      "imagem": ""
+    },
+    {
+      "dia": 3,
+      "mes": 4,
+      "nome": "São Ricardo de Chichester",
+      "historia": "Bispo inglês do século XIII, conhecido pela simplicidade de vida e pelo cuidado com os pobres.",
+      "imagem": ""
+    },
+    {
+      "dia": 4,
+      "mes": 4,
+      "nome": "Santo Isidoro de Sevilha",
+      "historia": "Bispo e doutor da Igreja no século VII, reuniu todo o conhecimento de sua época em uma grande enciclopédia.",
+      "imagem": ""
+    },
+    {
+      "dia": 5,
+      "mes": 4,
+      "nome": "São Vicente Ferrer",
+      "historia": "Frade dominicano espanhol, grande pregador que percorreu a Europa chamando o povo à conversão.",
+      "imagem": ""
+    },
+    {
+      "dia": 6,
+      "mes": 4,
+      "nome": "São Guilherme, abade",
+      "historia": "Cônego francês do século XII enviado à Dinamarca para reformar a vida religiosa, onde foi abade por muitos anos.",
+      "imagem": ""
+    },
+    {
+      "dia": 7,
+      "mes": 4,
+      "nome": "São João Batista de La Salle",
+      "historia": "Sacerdote francês que fundou os Irmãos das Escolas Cristãs e revolucionou a educação dos pobres. É padroeiro dos professores.",
+      "imagem": ""
+    },
+    {
+      "dia": 8,
+      "mes": 4,
+      "nome": "Santa Júlia Billiart",
+      "historia": "Religiosa francesa que, mesmo paralítica por muitos anos, fundou as Irmãs de Notre-Dame de Namur, dedicadas à educação.",
+      "imagem": ""
+    },
+    {
+      "dia": 9,
+      "mes": 4,
+      "nome": "Santa Maria de Cléofas",
+      "historia": "Uma das mulheres que acompanharam Jesus e estiveram ao pé da cruz com Nossa Senhora.",
+      "imagem": ""
+    },
+    {
+      "dia": 10,
+      "mes": 4,
+      "nome": "Santa Madalena de Canossa",
+      "historia": "Nobre italiana que fundou as Filhas da Caridade Canossianas, dedicadas à educação e ao cuidado dos pobres.",
+      "imagem": ""
+    },
+    {
+      "dia": 11,
+      "mes": 4,
+      "nome": "Santo Estanislau",
+      "historia": "Bispo de Cracóvia no século XI, defendeu a moral cristã diante do rei e foi martirizado. É padroeiro da Polônia.",
+      "imagem": ""
+    },
+    {
+      "dia": 12,
+      "mes": 4,
+      "nome": "São Júlio I, papa",
+      "historia": "Papa do século IV que defendeu a fé verdadeira contra o arianismo e acolheu Santo Atanásio no exílio.",
+      "imagem": ""
+    },
+    {
+      "dia": 13,
+      "mes": 4,
+      "nome": "São Martinho I, papa",
+      "historia": "Papa do século VII que defendeu a doutrina sobre Cristo e, por isso, foi exilado e morreu em sofrimento. É o último papa mártir.",
+      "imagem": ""
+    },
+    {
+      "dia": 14,
+      "mes": 4,
+      "nome": "Santa Liduína",
+      "historia": "Jovem holandesa que, após um acidente, passou a vida acamada, oferecendo seus sofrimentos com fé. É padroeira dos doentes crônicos.",
+      "imagem": ""
+    },
+    {
+      "dia": 15,
+      "mes": 4,
+      "nome": "São César de Bus",
+      "historia": "Sacerdote francês que fundou os Padres da Doutrina Cristã para ensinar o catecismo ao povo simples.",
+      "imagem": ""
+    },
+    {
+      "dia": 16,
+      "mes": 4,
+      "nome": "Santa Bernadete Soubirous",
+      "historia": "Jovem pobre de Lourdes que viu Nossa Senhora em 1858. Depois tornou-se religiosa e viveu escondida, em humildade e oração.",
+      "imagem": ""
+    },
+    {
+      "dia": 17,
+      "mes": 4,
+      "nome": "Santo Aniceto, papa",
+      "historia": "Papa do século II que acolheu São Policarpo em Roma e defendeu a Igreja contra falsos ensinamentos.",
+      "imagem": ""
+    },
+    {
+      "dia": 18,
+      "mes": 4,
+      "nome": "São Galdino",
+      "historia": "Arcebispo de Milão no século XII, reconstruiu a cidade após a guerra e cuidou dos pobres e prisioneiros.",
+      "imagem": ""
+    },
+    {
+      "dia": 19,
+      "mes": 4,
+      "nome": "Santo Expedito",
+      "historia": "Comandante romano que se converteu e não adiou sua decisão por Cristo, sendo martirizado no século IV. É o santo das causas urgentes.",
+      "imagem": ""
+    },
+    {
+      "dia": 20,
+      "mes": 4,
+      "nome": "Santa Inês de Montepulciano",
+      "historia": "Religiosa dominicana italiana, abadessa desde muito jovem, conhecida pela vida de oração e pelos milagres.",
+      "imagem": ""
+    },
+    {
+      "dia": 21,
+      "mes": 4,
+      "nome": "Santo Anselmo",
+      "historia": "Monge beneditino, arcebispo de Cantuária e doutor da Igreja, ensinou a \"fé que busca compreender\".",
+      "imagem": ""
+    },
+    {
+      "dia": 22,
+      "mes": 4,
+      "nome": "São Sotero e São Caio, papas",
+      "historia": "Dois papas dos primeiros séculos lembrados pela caridade com as comunidades perseguidas e pela firmeza na fé.",
+      "imagem": ""
+    },
+    {
+      "dia": 23,
+      "mes": 4,
+      "nome": "São Jorge",
+      "historia": "Soldado romano que deu a vida por Cristo no século IV. Representado vencendo o dragão, é símbolo da vitória do bem sobre o mal.",
+      "imagem": ""
+    },
+    {
+      "dia": 24,
+      "mes": 4,
+      "nome": "São Fiel de Sigmaringa",
+      "historia": "Advogado que se tornou frade capuchinho e pregador na Suíça, onde foi martirizado em 1622.",
+      "imagem": ""
+    },
+    {
+      "dia": 25,
+      "mes": 4,
+      "nome": "São Marcos Evangelista",
+      "historia": "Companheiro de São Pedro e São Paulo, escreveu o Evangelho mais antigo. É representado por um leão.",
+      "imagem": ""
+    },
+    {
+      "dia": 26,
+      "mes": 4,
+      "nome": "Nossa Senhora do Bom Conselho",
+      "historia": "Título de Maria venerado em Genazzano, na Itália, invocada por quem precisa de luz para tomar decisões.",
+      "imagem": ""
+    },
+    {
+      "dia": 27,
+      "mes": 4,
+      "nome": "Santa Zita",
+      "historia": "Empregada doméstica italiana do século XIII que santificou o trabalho diário com fé e caridade. É padroeira das empregadas domésticas.",
+      "imagem": ""
+    },
+    {
+      "dia": 28,
+      "mes": 4,
+      "nome": "São Luís Maria Grignion de Montfort",
+      "historia": "Missionário francês, grande apóstolo da devoção a Nossa Senhora, autor do \"Tratado da Verdadeira Devoção\".",
+      "imagem": ""
+    },
+    {
+      "dia": 29,
+      "mes": 4,
+      "nome": "Santa Catarina de Sena",
+      "historia": "Leiga dominicana e mística italiana, doutora da Igreja, aconselhou papas e trabalhou pela paz. É padroeira da Itália e da Europa.",
+      "imagem": ""
+    },
+    {
+      "dia": 30,
+      "mes": 4,
+      "nome": "São Pio V, papa",
+      "historia": "Frade dominicano e papa no século XVI, aplicou as reformas do Concílio de Trento e promoveu a oração do Rosário.",
+      "imagem": ""
+    },
+    {
+      "dia": 1,
+      "mes": 5,
+      "nome": "São José Operário",
+      "historia": "No Dia do Trabalho, a Igreja apresenta São José, o carpinteiro de Nazaré, como modelo de dignidade e santificação do trabalho.",
+      "imagem": ""
+    },
+    {
+      "dia": 2,
+      "mes": 5,
+      "nome": "Santo Atanásio",
+      "historia": "Bispo de Alexandria e doutor da Igreja, defendeu a divindade de Cristo contra o arianismo, mesmo sendo exilado cinco vezes.",
+      "imagem": ""
+    },
+    {
+      "dia": 3,
+      "mes": 5,
+      "nome": "São Filipe e São Tiago",
+      "historia": "Apóstolos de Jesus. Filipe levou Natanael a Cristo; Tiago, chamado Menor, foi bispo de Jerusalém.",
+      "imagem": ""
+    },
+    {
+      "dia": 4,
+      "mes": 5,
+      "nome": "São Floriano",
+      "historia": "Oficial romano martirizado no século IV por ajudar os cristãos. É padroeiro dos bombeiros.",
+      "imagem": ""
+    },
+    {
+      "dia": 5,
+      "mes": 5,
+      "nome": "Santo Hilário de Arles",
+      "historia": "Bispo de Arles no século V, conhecido pela pregação, pela vida pobre e pela caridade com os prisioneiros.",
+      "imagem": ""
+    },
+    {
+      "dia": 6,
+      "mes": 5,
+      "nome": "São Domingos Sávio",
+      "historia": "Aluno de Dom Bosco, viveu a santidade nas coisas simples do dia a dia e morreu aos 14 anos. É padroeiro dos adolescentes e das gestantes.",
+      "imagem": ""
+    },
+    {
+      "dia": 7,
+      "mes": 5,
+      "nome": "Santa Rosa Venerini",
+      "historia": "Pioneira na educação das mulheres na Itália, fundou escolas gratuitas para meninas pobres no século XVII.",
+      "imagem": ""
+    },
+    {
+      "dia": 8,
+      "mes": 5,
+      "nome": "São Vítor, o Mouro",
+      "historia": "Soldado africano a serviço de Roma, martirizado em Milão no início do século IV por não renunciar à fé.",
+      "imagem": ""
+    },
+    {
+      "dia": 9,
+      "mes": 5,
+      "nome": "São Pacômio",
+      "historia": "Monge egípcio do século IV, fundou os primeiros mosteiros com vida em comunidade e escreveu uma regra para os monges.",
+      "imagem": ""
+    },
+    {
+      "dia": 10,
+      "mes": 5,
+      "nome": "São Damião de Molokai",
+      "historia": "Missionário belga que dedicou a vida aos leprosos isolados na ilha de Molokai, no Havaí, e acabou contraindo a doença.",
+      "imagem": ""
+    },
+    {
+      "dia": 11,
+      "mes": 5,
+      "nome": "Santo Inácio de Láconi",
+      "historia": "Frade capuchinho da Sardenha que, por 40 anos, pediu esmolas pelas ruas, levando a todos uma palavra de consolo.",
+      "imagem": ""
+    },
+    {
+      "dia": 12,
+      "mes": 5,
+      "nome": "São Pancrácio",
+      "historia": "Jovem órfão de apenas 14 anos, martirizado em Roma no século IV por confessar a fé em Cristo.",
+      "imagem": ""
+    },
+    {
+      "dia": 13,
+      "mes": 5,
+      "nome": "Nossa Senhora de Fátima",
+      "historia": "Em 1917, Nossa Senhora apareceu a três pastorinhos em Fátima, Portugal, pedindo oração do terço, penitência e conversão.",
+      "imagem": ""
+    },
+    {
+      "dia": 14,
+      "mes": 5,
+      "nome": "São Matias",
+      "historia": "Escolhido pelos apóstolos para ocupar o lugar de Judas Iscariotes, foi testemunha da Ressurreição e anunciou o Evangelho.",
+      "imagem": ""
+    },
+    {
+      "dia": 15,
+      "mes": 5,
+      "nome": "Santo Isidoro Lavrador",
+      "historia": "Agricultor espanhol que unia trabalho e oração e partilhava o pouco que tinha com os pobres. É padroeiro dos agricultores.",
+      "imagem": ""
+    },
+    {
+      "dia": 16,
+      "mes": 5,
+      "nome": "São Simão Stock",
+      "historia": "Superior dos Carmelitas no século XIII. Segundo a tradição, recebeu de Nossa Senhora o escapulário do Carmo.",
+      "imagem": ""
+    },
+    {
+      "dia": 17,
+      "mes": 5,
+      "nome": "São Pascoal Bailão",
+      "historia": "Pastor e depois frade franciscano espanhol, grande adorador de Jesus na Eucaristia. É padroeiro dos congressos eucarísticos.",
+      "imagem": ""
+    },
+    {
+      "dia": 18,
+      "mes": 5,
+      "nome": "São João I, papa",
+      "historia": "Papa do século VI que, enviado em missão a Constantinopla, foi preso pelo rei Teodorico ao voltar e morreu no cárcere.",
+      "imagem": ""
+    },
+    {
+      "dia": 19,
+      "mes": 5,
+      "nome": "São Celestino V, papa",
+      "historia": "Eremita que foi eleito papa já idoso e, com humildade, renunciou ao cargo poucos meses depois para voltar à oração.",
+      "imagem": ""
+    },
+    {
+      "dia": 20,
+      "mes": 5,
+      "nome": "São Bernardino de Sena",
+      "historia": "Frade franciscano e grande pregador italiano, difundiu a devoção ao Santíssimo Nome de Jesus.",
+      "imagem": ""
+    },
+    {
+      "dia": 21,
+      "mes": 5,
+      "nome": "São Cristóvão Magallanes e companheiros",
+      "historia": "Sacerdotes e leigos mexicanos martirizados durante a perseguição religiosa no México, na década de 1920.",
+      "imagem": ""
+    },
+    {
+      "dia": 22,
+      "mes": 5,
+      "nome": "Santa Rita de Cássia",
+      "historia": "Esposa, mãe, viúva e depois religiosa agostiniana, viveu o perdão em meio ao sofrimento. É a santa das causas impossíveis.",
+      "imagem": ""
+    },
+    {
+      "dia": 23,
+      "mes": 5,
+      "nome": "São João Batista de Rossi",
+      "historia": "Sacerdote romano que dedicou a vida aos pobres, doentes e moradores de rua, sendo incansável no confessionário.",
+      "imagem": ""
+    },
+    {
+      "dia": 24,
+      "mes": 5,
+      "nome": "Nossa Senhora Auxiliadora",
+      "historia": "Título de Maria como auxílio dos cristãos, muito querido por São João Bosco, que lhe dedicou sua obra.",
+      "imagem": ""
+    },
+    {
+      "dia": 25,
+      "mes": 5,
+      "nome": "São Beda, o Venerável",
+      "historia": "Monge e doutor da Igreja na Inglaterra do século VIII, escreveu a primeira história da Igreja inglesa.",
+      "imagem": ""
+    },
+    {
+      "dia": 26,
+      "mes": 5,
+      "nome": "São Filipe Néri",
+      "historia": "Sacerdote de Roma conhecido pela alegria e pelo bom humor, fundou a Congregação do Oratório. É o \"santo da alegria\".",
+      "imagem": ""
+    },
+    {
+      "dia": 27,
+      "mes": 5,
+      "nome": "Santo Agostinho de Cantuária",
+      "historia": "Monge enviado pelo papa Gregório Magno para evangelizar a Inglaterra, tornou-se o primeiro arcebispo de Cantuária.",
+      "imagem": ""
+    },
+    {
+      "dia": 28,
+      "mes": 5,
+      "nome": "São Germano de Paris",
+      "historia": "Bispo de Paris no século VI, conhecido pela generosidade com os pobres e pela coragem diante dos reis.",
+      "imagem": ""
+    },
+    {
+      "dia": 29,
+      "mes": 5,
+      "nome": "São Paulo VI, papa",
+      "historia": "Papa que concluiu o Concílio Vaticano II e foi o primeiro a viajar pelos cinco continentes. Canonizado em 2018.",
+      "imagem": ""
+    },
+    {
+      "dia": 30,
+      "mes": 5,
+      "nome": "Santa Joana d'Arc",
+      "historia": "Jovem camponesa francesa que, obedecendo a vozes do céu, liderou o exército da França. Morreu queimada aos 19 anos.",
+      "imagem": ""
+    },
+    {
+      "dia": 31,
+      "mes": 5,
+      "nome": "Visitação de Nossa Senhora",
+      "historia": "Maria vai às pressas visitar a prima Isabel, que a saúda: \"Bendita és tu entre as mulheres\". Maria canta o Magnificat.",
+      "imagem": ""
+    },
+    {
+      "dia": 1,
+      "mes": 6,
+      "nome": "São Justino",
+      "historia": "Filósofo que encontrou no cristianismo a verdade que buscava. Defendeu a fé com seus escritos e foi martirizado em Roma no século II.",
+      "imagem": ""
+    },
+    {
+      "dia": 2,
+      "mes": 6,
+      "nome": "São Marcelino e São Pedro",
+      "historia": "Sacerdote e exorcista martirizados em Roma no século IV, lembrados até hoje na Oração Eucarística I da missa.",
+      "imagem": ""
+    },
+    {
+      "dia": 3,
+      "mes": 6,
+      "nome": "São Carlos Lwanga e companheiros",
+      "historia": "Jovens cristãos de Uganda martirizados em 1886 por se recusarem a renunciar à fé e à castidade.",
+      "imagem": ""
+    },
+    {
+      "dia": 4,
+      "mes": 6,
+      "nome": "São Francisco Caracciolo",
+      "historia": "Sacerdote italiano que fundou os Clérigos Regulares Menores, dedicados à adoração e ao serviço dos pobres.",
+      "imagem": ""
+    },
+    {
+      "dia": 5,
+      "mes": 6,
+      "nome": "São Bonifácio",
+      "historia": "Monge inglês que evangelizou a Alemanha no século VIII e foi martirizado aos 80 anos. É o apóstolo da Alemanha.",
+      "imagem": ""
+    },
+    {
+      "dia": 6,
+      "mes": 6,
+      "nome": "São Norberto",
+      "historia": "Nobre alemão que se converteu, renunciou à riqueza e fundou a Ordem dos Premonstratenses. Foi arcebispo de Magdeburgo.",
+      "imagem": ""
+    },
+    {
+      "dia": 7,
+      "mes": 6,
+      "nome": "São Roberto de Newminster",
+      "historia": "Monge cisterciense inglês do século XII, abade conhecido pela oração e pela vida humilde.",
+      "imagem": ""
+    },
+    {
+      "dia": 8,
+      "mes": 6,
+      "nome": "São Medardo",
+      "historia": "Bispo francês do século VI, conhecido pela bondade com os pobres. É invocado pelos agricultores por causa das chuvas.",
+      "imagem": ""
+    },
+    {
+      "dia": 9,
+      "mes": 6,
+      "nome": "São José de Anchieta",
+      "historia": "Jesuíta das Canárias que chegou ao Brasil em 1553, ajudou a fundar São Paulo e evangelizou os indígenas. É o Apóstolo do Brasil.",
+      "imagem": ""
+    },
+    {
+      "dia": 10,
+      "mes": 6,
+      "nome": "São Landerico de Paris",
+      "historia": "Bispo de Paris no século VII, vendeu os bens da Igreja para alimentar o povo na fome e fundou o primeiro hospital da cidade.",
+      "imagem": ""
+    },
+    {
+      "dia": 11,
+      "mes": 6,
+      "nome": "São Barnabé",
+      "historia": "Companheiro de São Paulo nas viagens missionárias, era chamado de \"filho da consolação\" pela bondade.",
+      "imagem": ""
+    },
+    {
+      "dia": 12,
+      "mes": 6,
+      "nome": "São Gaspar Bertoni",
+      "historia": "Sacerdote italiano que fundou os Estigmatinos, dedicados às missões populares e à formação dos jovens.",
+      "imagem": ""
+    },
+    {
+      "dia": 13,
+      "mes": 6,
+      "nome": "Santo Antônio",
+      "historia": "Frade franciscano nascido em Lisboa, grande pregador e doutor da Igreja. É invocado para achar coisas perdidas e é o santo casamenteiro.",
+      "imagem": ""
+    },
+    {
+      "dia": 14,
+      "mes": 6,
+      "nome": "Santo Eliseu, profeta",
+      "historia": "Discípulo do profeta Elias, recebeu dele o manto e o espírito profético e realizou muitos milagres em Israel.",
+      "imagem": ""
+    },
+    {
+      "dia": 15,
+      "mes": 6,
+      "nome": "Santa Germana Cousin",
+      "historia": "Pastora francesa maltratada pela família, que respondeu com paciência, oração e caridade com os mais pobres.",
+      "imagem": ""
+    },
+    {
+      "dia": 16,
+      "mes": 6,
+      "nome": "São João Francisco Régis",
+      "historia": "Jesuíta francês que percorreu as montanhas pregando missões e ajudando mulheres em situação de risco.",
+      "imagem": ""
+    },
+    {
+      "dia": 17,
+      "mes": 6,
+      "nome": "Santo Alberto Chmielowski",
+      "historia": "Pintor polonês que deixou a arte para servir os mendigos, fundando os Irmãos e Irmãs Albertinos.",
+      "imagem": ""
+    },
+    {
+      "dia": 18,
+      "mes": 6,
+      "nome": "São Gregório Barbarigo",
+      "historia": "Bispo e cardeal italiano do século XVII, aplicou o Concílio de Trento e cuidou com dedicação da formação do clero.",
+      "imagem": ""
+    },
+    {
+      "dia": 19,
+      "mes": 6,
+      "nome": "São Romualdo",
+      "historia": "Monge italiano que fundou os Camaldulenses, unindo a vida de eremita e a vida em comunidade.",
+      "imagem": ""
+    },
+    {
+      "dia": 20,
+      "mes": 6,
+      "nome": "São Silvério, papa",
+      "historia": "Papa do século VI que foi deposto e exilado por defender a fé, morrendo na ilha de Palmarola.",
+      "imagem": ""
+    },
+    {
+      "dia": 21,
+      "mes": 6,
+      "nome": "São Luís Gonzaga",
+      "historia": "Jovem nobre italiano que renunciou à herança para ser jesuíta. Morreu aos 23 anos cuidando de doentes da peste. É padroeiro da juventude.",
+      "imagem": ""
+    },
+    {
+      "dia": 22,
+      "mes": 6,
+      "nome": "São Tomás Moro e São João Fisher",
+      "historia": "Chanceler e bispo ingleses que preferiram a morte a trair a consciência e a unidade da Igreja, em 1535.",
+      "imagem": ""
+    },
+    {
+      "dia": 23,
+      "mes": 6,
+      "nome": "São José Cafasso",
+      "historia": "Sacerdote italiano, formador de padres e apóstolo dos presos e condenados à morte. Foi diretor espiritual de Dom Bosco.",
+      "imagem": ""
+    },
+    {
+      "dia": 24,
+      "mes": 6,
+      "nome": "Natividade de São João Batista",
+      "historia": "Celebra o nascimento do precursor de Jesus. É a grande festa de São João, alegria das festas juninas.",
+      "imagem": ""
+    },
+    {
+      "dia": 25,
+      "mes": 6,
+      "nome": "São Guilherme de Vercelli",
+      "historia": "Peregrino e eremita italiano que fundou o mosteiro de Montevergine, onde viveu em oração e penitência.",
+      "imagem": ""
+    },
+    {
+      "dia": 26,
+      "mes": 6,
+      "nome": "São Josemaria Escrivá",
+      "historia": "Sacerdote espanhol que fundou o Opus Dei, ensinando que o trabalho e a vida comum são caminhos de santidade.",
+      "imagem": ""
+    },
+    {
+      "dia": 27,
+      "mes": 6,
+      "nome": "Nossa Senhora do Perpétuo Socorro",
+      "historia": "Título de Maria representado num ícone antigo, venerado pelos Redentoristas, que mostra a Mãe sempre pronta a socorrer seus filhos.",
+      "imagem": ""
+    },
+    {
+      "dia": 28,
+      "mes": 6,
+      "nome": "Santo Irineu",
+      "historia": "Bispo de Lyon e discípulo de São Policarpo, defendeu a fé contra as heresias. Disse: \"A glória de Deus é o homem vivo\".",
+      "imagem": ""
+    },
+    {
+      "dia": 29,
+      "mes": 6,
+      "nome": "São Pedro e São Paulo",
+      "historia": "Colunas da Igreja: Pedro, a rocha sobre a qual Cristo a edificou; Paulo, o apóstolo dos povos. Ambos foram martirizados em Roma.",
+      "imagem": ""
+    },
+    {
+      "dia": 30,
+      "mes": 6,
+      "nome": "Primeiros Mártires da Igreja de Roma",
+      "historia": "Cristãos martirizados em Roma na perseguição de Nero, no ano 64, as primeiras testemunhas da fé na capital do império.",
+      "imagem": ""
+    },
+    {
+      "dia": 1,
+      "mes": 7,
+      "nome": "Santo Oliver Plunkett",
+      "historia": "Arcebispo de Armagh, na Irlanda, que cuidou do povo durante a perseguição aos católicos e foi martirizado em Londres em 1681.",
+      "imagem": ""
+    },
+    {
+      "dia": 2,
+      "mes": 7,
+      "nome": "São Bernardino Realino",
+      "historia": "Sacerdote da Companhia de Jesus que resplandeceu por caridade e bondade. Rejeitando as honras mundanas, dedicou-se à pastoral dos presos e doentes e ao ministério da palavra e da penitência. Tornou-se um santo padroeiro de uma cidade toda mesmo em vida.",
+      "imagem": ""
+    },
+    {
+      "dia": 3,
+      "mes": 7,
+      "nome": "São Tomé",
+      "historia": "Apóstolo que duvidou da Ressurreição até tocar as chagas de Jesus e exclamou: \"Meu Senhor e meu Deus!\". Levou o Evangelho até a Índia.",
+      "imagem": ""
+    },
+    {
+      "dia": 4,
+      "mes": 7,
+      "nome": "Santa Isabel de Portugal",
+      "historia": "Rainha de Portugal conhecida pela caridade e por promover a paz entre familiares em guerra. É a Rainha Santa.",
+      "imagem": ""
+    },
+    {
+      "dia": 5,
+      "mes": 7,
+      "nome": "Santo Antônio Maria Zaccaria",
+      "historia": "Médico italiano que se tornou sacerdote e fundou os Barnabitas, dedicados à renovação da vida cristã.",
+      "imagem": ""
+    },
+    {
+      "dia": 6,
+      "mes": 7,
+      "nome": "Santa Maria Goretti",
+      "historia": "Menina italiana de 11 anos que morreu defendendo sua pureza e perdoou seu agressor antes de morrer. Ele depois se converteu.",
+      "imagem": ""
+    },
+    {
+      "dia": 7,
+      "mes": 7,
+      "nome": "São Vilibaldo",
+      "historia": "Monge inglês, peregrino à Terra Santa, que se tornou missionário e bispo de Eichstätt, na Alemanha.",
+      "imagem": ""
+    },
+    {
+      "dia": 8,
+      "mes": 7,
+      "nome": "Santo Áquila e Santa Priscila",
+      "historia": "Casal de fabricantes de tendas que acolheu São Paulo em sua casa e colaborou com ele no anúncio do Evangelho.",
+      "imagem": ""
+    },
+    {
+      "dia": 9,
+      "mes": 7,
+      "nome": "Santa Paulina",
+      "historia": "Nascida na Itália e criada em Santa Catarina, fundou as Irmãzinhas da Imaculada Conceição. É a primeira santa do Brasil.",
+      "imagem": ""
+    },
+    {
+      "dia": 10,
+      "mes": 7,
+      "nome": "Santos Sete Irmãos, mártires",
+      "historia": "Sete irmãos, filhos de Santa Felicidade, martirizados em Roma no século II por não renunciarem à fé.",
+      "imagem": ""
+    },
+    {
+      "dia": 11,
+      "mes": 7,
+      "nome": "São Bento",
+      "historia": "Pai dos monges do Ocidente, escreveu a Regra que une oração e trabalho: \"Ora et labora\". É padroeiro da Europa.",
+      "imagem": ""
+    },
+    {
+      "dia": 12,
+      "mes": 7,
+      "nome": "São João Gualberto",
+      "historia": "Nobre florentino que perdoou o assassino do irmão numa Sexta-feira Santa, tornou-se monge e fundou os Valombrosanos.",
+      "imagem": ""
+    },
+    {
+      "dia": 13,
+      "mes": 7,
+      "nome": "Santo Henrique",
+      "historia": "Imperador do Sacro Império que governou com justiça e fé, apoiando a Igreja e os mosteiros.",
+      "imagem": ""
+    },
+    {
+      "dia": 14,
+      "mes": 7,
+      "nome": "São Camilo de Lélis",
+      "historia": "Ex-soldado e jogador que, após a conversão, dedicou-se aos doentes e fundou os Camilianos. É padroeiro dos hospitais e enfermeiros.",
+      "imagem": ""
+    },
+    {
+      "dia": 15,
+      "mes": 7,
+      "nome": "São Boaventura",
+      "historia": "Frade franciscano, cardeal e doutor da Igreja, escreveu a vida de São Francisco e grandes obras sobre a vida espiritual.",
+      "imagem": ""
+    },
+    {
+      "dia": 16,
+      "mes": 7,
+      "nome": "Nossa Senhora do Carmo",
+      "historia": "Título de Maria ligado ao Monte Carmelo e à Ordem dos Carmelitas, que difundiu a devoção ao escapulário.",
+      "imagem": ""
+    },
+    {
+      "dia": 17,
+      "mes": 7,
+      "nome": "Santo Aleixo",
+      "historia": "Segundo a tradição, jovem romano que deixou a riqueza para viver como mendigo e peregrino, servindo a Deus em segredo.",
+      "imagem": ""
+    },
+    {
+      "dia": 18,
+      "mes": 7,
+      "nome": "São Frederico de Utrecht",
+      "historia": "Bispo de Utrecht, na Holanda, no século IX, que evangelizou a região e foi martirizado.",
+      "imagem": ""
+    },
+    {
+      "dia": 19,
+      "mes": 7,
+      "nome": "Santo Arsênio, o Grande",
+      "historia": "Tutor dos filhos do imperador romano, deixou a corte para viver como monge no deserto do Egito.",
+      "imagem": ""
+    },
+    {
+      "dia": 20,
+      "mes": 7,
+      "nome": "Santo Apolinário",
+      "historia": "Primeiro bispo de Ravena, na Itália, que sofreu muito pela fé e é venerado como mártir.",
+      "imagem": ""
+    },
+    {
+      "dia": 21,
+      "mes": 7,
+      "nome": "São Lourenço de Bríndisi",
+      "historia": "Frade capuchinho, grande pregador e doutor da Igreja, conhecia várias línguas e trabalhou pela paz na Europa.",
+      "imagem": ""
+    },
+    {
+      "dia": 22,
+      "mes": 7,
+      "nome": "Santa Maria Madalena",
+      "historia": "Discípula fiel que seguiu Jesus até a cruz e foi a primeira testemunha da Ressurreição. É a \"apóstola dos apóstolos\".",
+      "imagem": ""
+    },
+    {
+      "dia": 23,
+      "mes": 7,
+      "nome": "Santa Brígida da Suécia",
+      "historia": "Esposa, mãe de oito filhos e mística, fundou a Ordem do Santíssimo Salvador. É padroeira da Europa.",
+      "imagem": ""
+    },
+    {
+      "dia": 24,
+      "mes": 7,
+      "nome": "São Charbel Makhlouf",
+      "historia": "Monge e eremita libanês, viveu em oração e silêncio. Muitos milagres são atribuídos à sua intercessão.",
+      "imagem": ""
+    },
+    {
+      "dia": 25,
+      "mes": 7,
+      "nome": "São Tiago Maior",
+      "historia": "Apóstolo, irmão de São João, foi o primeiro apóstolo martirizado. Seu túmulo em Santiago de Compostela é destino de peregrinos.",
+      "imagem": ""
+    },
+    {
+      "dia": 26,
+      "mes": 7,
+      "nome": "São Joaquim e Sant'Ana",
+      "historia": "Pais de Nossa Senhora e avós de Jesus. Neste dia também se comemora o Dia dos Avós.",
+      "imagem": ""
+    },
+    {
+      "dia": 27,
+      "mes": 7,
+      "nome": "São Pantaleão",
+      "historia": "Médico que atendia os doentes gratuitamente e foi martirizado no século IV. É padroeiro dos médicos.",
+      "imagem": ""
+    },
+    {
+      "dia": 28,
+      "mes": 7,
+      "nome": "São Nazário e São Celso",
+      "historia": "Mártires dos primeiros séculos, cujos corpos foram encontrados por Santo Ambrósio em Milão.",
+      "imagem": ""
+    },
+    {
+      "dia": 29,
+      "mes": 7,
+      "nome": "Santa Marta, Santa Maria e São Lázaro",
+      "historia": "Irmãos de Betânia, amigos de Jesus, que o acolhiam em sua casa. Lázaro foi ressuscitado por Ele.",
+      "imagem": ""
+    },
+    {
+      "dia": 30,
+      "mes": 7,
+      "nome": "São Pedro Crisólogo",
+      "historia": "Bispo de Ravena e doutor da Igreja, chamado \"palavra de ouro\" por seus sermões breves e profundos.",
+      "imagem": ""
+    },
+    {
+      "dia": 31,
+      "mes": 7,
+      "nome": "Santo Inácio de Loyola",
+      "historia": "Soldado espanhol que se converteu enquanto se recuperava de um ferimento e fundou a Companhia de Jesus, os Jesuítas.",
+      "imagem": ""
+    },
+    {
+      "dia": 1,
+      "mes": 8,
+      "nome": "Santo Afonso Maria de Ligório",
+      "historia": "Advogado que se tornou sacerdote, fundou os Redentoristas e é doutor da Igreja. É padroeiro dos confessores e moralistas.",
+      "imagem": ""
+    },
+    {
+      "dia": 2,
+      "mes": 8,
+      "nome": "São Pedro Juliano Eymard",
+      "historia": "Sacerdote francês, fundador dos Sacramentinos, foi um grande apóstolo da adoração a Jesus na Eucaristia.",
+      "imagem": ""
+    },
+    {
+      "dia": 3,
+      "mes": 8,
+      "nome": "Santa Lídia",
+      "historia": "Comerciante de púrpura que acolheu São Paulo em Filipos, foi batizada com sua família e abriu sua casa à comunidade.",
+      "imagem": ""
+    },
+    {
+      "dia": 4,
+      "mes": 8,
+      "nome": "São João Maria Vianney",
+      "historia": "O Cura d'Ars, sacerdote francês que passava até 16 horas por dia no confessionário. É padroeiro dos padres.",
+      "imagem": ""
+    },
+    {
+      "dia": 5,
+      "mes": 8,
+      "nome": "Nossa Senhora das Neves",
+      "historia": "Celebra a dedicação da Basílica de Santa Maria Maior, em Roma, ligada à tradição de uma neve milagrosa em pleno verão.",
+      "imagem": ""
+    },
+    {
+      "dia": 6,
+      "mes": 8,
+      "nome": "Transfiguração do Senhor",
+      "historia": "No monte Tabor, Jesus mostra sua glória a Pedro, Tiago e João, e o Pai diz: \"Este é o meu Filho amado, escutai-o\".",
+      "imagem": ""
+    },
+    {
+      "dia": 7,
+      "mes": 8,
+      "nome": "São Caetano",
+      "historia": "Sacerdote italiano que fundou os Teatinos e confiava totalmente na Providência. É padroeiro do pão e do trabalho.",
+      "imagem": ""
+    },
+    {
+      "dia": 8,
+      "mes": 8,
+      "nome": "São Domingos",
+      "historia": "Sacerdote espanhol que fundou a Ordem dos Pregadores, os Dominicanos, e difundiu a oração do Rosário.",
+      "imagem": ""
+    },
+    {
+      "dia": 9,
+      "mes": 8,
+      "nome": "Santa Teresa Benedita da Cruz (Edith Stein)",
+      "historia": "Filósofa judia alemã que se converteu e tornou-se carmelita. Foi morta em Auschwitz em 1942. É padroeira da Europa.",
+      "imagem": ""
+    },
+    {
+      "dia": 10,
+      "mes": 8,
+      "nome": "São Lourenço",
+      "historia": "Diácono de Roma que cuidava dos pobres. Martirizado numa grelha em 258, apresentou os pobres como \"os tesouros da Igreja\".",
+      "imagem": ""
+    },
+    {
+      "dia": 11,
+      "mes": 8,
+      "nome": "Santa Clara",
+      "historia": "Seguidora de São Francisco de Assis, fundou as Clarissas e viveu a pobreza com alegria. É padroeira da televisão.",
+      "imagem": ""
+    },
+    {
+      "dia": 12,
+      "mes": 8,
+      "nome": "Santa Joana Francisca de Chantal",
+      "historia": "Viúva e mãe de família, fundou com São Francisco de Sales a Ordem da Visitação.",
+      "imagem": ""
+    },
+    {
+      "dia": 13,
+      "mes": 8,
+      "nome": "São Ponciano e Santo Hipólito",
+      "historia": "Um papa e um sacerdote que, depois de divergências, se reconciliaram no exílio e morreram mártires no século III.",
+      "imagem": ""
+    },
+    {
+      "dia": 14,
+      "mes": 8,
+      "nome": "São Maximiliano Kolbe",
+      "historia": "Frade franciscano polonês que ofereceu a vida no lugar de um pai de família no campo de concentração de Auschwitz, em 1941.",
+      "imagem": ""
+    },
+    {
+      "dia": 15,
+      "mes": 8,
+      "nome": "Assunção de Nossa Senhora",
+      "historia": "Maria, ao fim de sua vida terrena, foi elevada em corpo e alma à glória do céu. É sinal de esperança para todos nós.",
+      "imagem": ""
+    },
+    {
+      "dia": 16,
+      "mes": 8,
+      "nome": "São Roque",
+      "historia": "Peregrino francês que cuidava dos doentes da peste e acabou contraindo a doença, sendo alimentado por um cão. É protetor contra epidemias.",
+      "imagem": ""
+    },
+    {
+      "dia": 17,
+      "mes": 8,
+      "nome": "Santa Clara de Montefalco",
+      "historia": "Religiosa agostiniana italiana, mística, com profunda devoção à Paixão de Cristo.",
+      "imagem": ""
+    },
+    {
+      "dia": 18,
+      "mes": 8,
+      "nome": "Santa Helena",
+      "historia": "Mãe do imperador Constantino, foi à Terra Santa e, segundo a tradição, encontrou a cruz de Cristo.",
+      "imagem": ""
+    },
+    {
+      "dia": 19,
+      "mes": 8,
+      "nome": "São João Eudes",
+      "historia": "Sacerdote francês, missionário e grande promotor da devoção aos Sagrados Corações de Jesus e Maria.",
+      "imagem": ""
+    },
+    {
+      "dia": 20,
+      "mes": 8,
+      "nome": "São Bernardo de Claraval",
+      "historia": "Monge cisterciense e doutor da Igreja, chamado \"doutor melífluo\" pela doçura de suas palavras sobre Maria.",
+      "imagem": ""
+    },
+    {
+      "dia": 21,
+      "mes": 8,
+      "nome": "São Pio X, papa",
+      "historia": "Papa de origem humilde que incentivou a comunhão frequente e a primeira comunhão das crianças.",
+      "imagem": ""
+    },
+    {
+      "dia": 22,
+      "mes": 8,
+      "nome": "Nossa Senhora Rainha",
+      "historia": "Uma semana depois da Assunção, a Igreja celebra Maria coroada como Rainha do céu e da terra.",
+      "imagem": ""
+    },
+    {
+      "dia": 23,
+      "mes": 8,
+      "nome": "Santa Rosa de Lima",
+      "historia": "Jovem peruana que viveu em oração e penitência e cuidava dos pobres e doentes. É a primeira santa das Américas.",
+      "imagem": ""
+    },
+    {
+      "dia": 24,
+      "mes": 8,
+      "nome": "São Bartolomeu",
+      "historia": "Apóstolo, também chamado Natanael, de quem Jesus disse: \"Eis um verdadeiro israelita, em quem não há falsidade\".",
+      "imagem": ""
+    },
+    {
+      "dia": 25,
+      "mes": 8,
+      "nome": "São Luís de França",
+      "historia": "Rei da França que governou com justiça, cuidava pessoalmente dos pobres e viveu profunda fé.",
+      "imagem": ""
+    },
+    {
+      "dia": 26,
+      "mes": 8,
+      "nome": "Santa Teresa de Jesus Jornet",
+      "historia": "Fundadora das Irmãzinhas dos Anciãos Desamparados, na Espanha, dedicadas ao cuidado dos idosos pobres.",
+      "imagem": ""
+    },
+    {
+      "dia": 27,
+      "mes": 8,
+      "nome": "Santa Mônica",
+      "historia": "Mãe de Santo Agostinho, rezou por mais de 30 anos pela conversão do filho. É padroeira das mães.",
+      "imagem": ""
+    },
+    {
+      "dia": 28,
+      "mes": 8,
+      "nome": "Santo Agostinho",
+      "historia": "Depois de uma juventude longe de Deus, converteu-se e tornou-se bispo e doutor da Igreja. Escreveu: \"Inquieto está o nosso coração enquanto não repousa em Ti\".",
+      "imagem": ""
+    },
+    {
+      "dia": 29,
+      "mes": 8,
+      "nome": "Martírio de São João Batista",
+      "historia": "Lembra a morte do precursor de Jesus, decapitado por ordem de Herodes por defender a verdade.",
+      "imagem": ""
+    },
+    {
+      "dia": 30,
+      "mes": 8,
+      "nome": "Santa Joana Jugan",
+      "historia": "Francesa que acolheu em sua casa uma idosa cega e assim começou as Irmãzinhas dos Pobres, dedicadas aos idosos.",
+      "imagem": ""
+    },
+    {
+      "dia": 31,
+      "mes": 8,
+      "nome": "São Raimundo Nonato",
+      "historia": "Frade mercedário espanhol que se ofereceu como refém para libertar cristãos cativos. É padroeiro das gestantes e parteiras.",
+      "imagem": ""
+    },
+    {
+      "dia": 1,
+      "mes": 9,
+      "nome": "Santo Egídio, abade",
+      "historia": "Eremita e abade do século VII no sul da França, protetor dos pobres, deficientes e marginalizados.",
+      "imagem": ""
+    },
+    {
+      "dia": 2,
+      "mes": 9,
+      "nome": "Santa Ingrid da Suécia",
+      "historia": "Viúva sueca que, após peregrinar à Terra Santa, fundou o primeiro mosteiro de dominicanas da Suécia.",
+      "imagem": ""
+    },
+    {
+      "dia": 3,
+      "mes": 9,
+      "nome": "São Gregório Magno",
+      "historia": "Papa e doutor da Igreja no século VI, reformou a liturgia, enviou missionários à Inglaterra e chamava-se \"servo dos servos de Deus\".",
+      "imagem": ""
+    },
+    {
+      "dia": 4,
+      "mes": 9,
+      "nome": "Santa Rosália",
+      "historia": "Jovem nobre siciliana que viveu como eremita numa gruta. É padroeira de Palermo, invocada contra a peste.",
+      "imagem": ""
+    },
+    {
+      "dia": 5,
+      "mes": 9,
+      "nome": "Santa Teresa de Calcutá",
+      "historia": "Religiosa que dedicou a vida aos mais pobres entre os pobres na Índia e fundou as Missionárias da Caridade.",
+      "imagem": ""
+    },
+    {
+      "dia": 6,
+      "mes": 9,
+      "nome": "São Zacarias, profeta",
+      "historia": "Profeta do Antigo Testamento que anunciou a vinda do Messias, rei humilde montado num jumentinho.",
+      "imagem": ""
+    },
+    {
+      "dia": 7,
+      "mes": 9,
+      "nome": "Santa Regina",
+      "historia": "Jovem francesa do século III, maltratada pela família por ser cristã, que foi martirizada por sua fé e pureza.",
+      "imagem": ""
+    },
+    {
+      "dia": 8,
+      "mes": 9,
+      "nome": "Natividade de Nossa Senhora",
+      "historia": "Celebra o nascimento da Virgem Maria, filha de São Joaquim e Sant'Ana, aurora da salvação.",
+      "imagem": ""
+    },
+    {
+      "dia": 9,
+      "mes": 9,
+      "nome": "São Pedro Claver",
+      "historia": "Jesuíta espanhol que, em Cartagena, na Colômbia, cuidou de milhares de africanos escravizados. Chamava-se \"escravo dos escravos\".",
+      "imagem": ""
+    },
+    {
+      "dia": 10,
+      "mes": 9,
+      "nome": "São Nicolau de Tolentino",
+      "historia": "Frade agostiniano italiano, pregador e muito dedicado aos doentes e às almas do purgatório.",
+      "imagem": ""
+    },
+    {
+      "dia": 11,
+      "mes": 9,
+      "nome": "São João Gabriel Perboyre",
+      "historia": "Missionário vicentino francês martirizado na China em 1840, numa cruz, como Jesus.",
+      "imagem": ""
+    },
+    {
+      "dia": 12,
+      "mes": 9,
+      "nome": "Santíssimo Nome de Maria",
+      "historia": "Dia de honrar o nome da Mãe de Jesus, invocado com amor e confiança pelos cristãos.",
+      "imagem": ""
+    },
+    {
+      "dia": 13,
+      "mes": 9,
+      "nome": "São João Crisóstomo",
+      "historia": "Bispo de Constantinopla e doutor da Igreja, chamado \"boca de ouro\" pela eloquência de suas pregações.",
+      "imagem": ""
+    },
+    {
+      "dia": 14,
+      "mes": 9,
+      "nome": "Exaltação da Santa Cruz",
+      "historia": "Festa que celebra a cruz de Cristo como sinal de amor e vitória sobre o pecado e a morte.",
+      "imagem": ""
+    },
+    {
+      "dia": 15,
+      "mes": 9,
+      "nome": "Nossa Senhora das Dores",
+      "historia": "Recorda as dores de Maria, especialmente ao pé da cruz, unida ao sofrimento do Filho.",
+      "imagem": ""
+    },
+    {
+      "dia": 16,
+      "mes": 9,
+      "nome": "São Cornélio e São Cipriano",
+      "historia": "Um papa e um bispo de Cartago do século III, unidos na defesa da Igreja e no martírio.",
+      "imagem": ""
+    },
+    {
+      "dia": 17,
+      "mes": 9,
+      "nome": "São Roberto Belarmino",
+      "historia": "Jesuíta, cardeal e doutor da Igreja, escreveu catecismos que ajudaram a ensinar a fé ao povo.",
+      "imagem": ""
+    },
+    {
+      "dia": 18,
+      "mes": 9,
+      "nome": "São José de Cupertino",
+      "historia": "Frade franciscano italiano de pouca instrução, mas de grande humildade e oração. É padroeiro dos estudantes em provas.",
+      "imagem": ""
+    },
+    {
+      "dia": 19,
+      "mes": 9,
+      "nome": "São Januário",
+      "historia": "Bispo de Benevento martirizado no século IV. Em Nápoles, seu sangue guardado em uma ampola se liquefaz em datas especiais.",
+      "imagem": ""
+    },
+    {
+      "dia": 20,
+      "mes": 9,
+      "nome": "Santo André Kim Taegon e companheiros",
+      "historia": "Primeiro sacerdote coreano, martirizado em 1846 com mais de cem leigos e missionários.",
+      "imagem": ""
+    },
+    {
+      "dia": 21,
+      "mes": 9,
+      "nome": "São Mateus",
+      "historia": "Cobrador de impostos que deixou tudo para seguir Jesus. Apóstolo e evangelista, é padroeiro dos contadores.",
+      "imagem": ""
+    },
+    {
+      "dia": 22,
+      "mes": 9,
+      "nome": "São Maurício e companheiros",
+      "historia": "Soldados de uma legião romana que, segundo a tradição, preferiram morrer a renunciar à fé, no século III.",
+      "imagem": ""
+    },
+    {
+      "dia": 23,
+      "mes": 9,
+      "nome": "São Pio de Pietrelcina",
+      "historia": "Frade capuchinho italiano que trazia os estigmas de Cristo e atendia multidões no confessionário. É o Padre Pio.",
+      "imagem": ""
+    },
+    {
+      "dia": 24,
+      "mes": 9,
+      "nome": "Nossa Senhora das Mercês",
+      "historia": "Título de Maria ligado à Ordem dos Mercedários, fundada para libertar cristãos que estavam cativos.",
+      "imagem": ""
+    },
+    {
+      "dia": 25,
+      "mes": 9,
+      "nome": "São Cléofas",
+      "historia": "Um dos dois discípulos que encontraram Jesus ressuscitado no caminho de Emaús e o reconheceram ao partir o pão.",
+      "imagem": ""
+    },
+    {
+      "dia": 26,
+      "mes": 9,
+      "nome": "São Cosme e São Damião",
+      "historia": "Irmãos gêmeos e médicos que tratavam os doentes de graça e foram martirizados. São padroeiros dos médicos e das crianças.",
+      "imagem": ""
+    },
+    {
+      "dia": 27,
+      "mes": 9,
+      "nome": "São Vicente de Paulo",
+      "historia": "Sacerdote francês que dedicou a vida aos pobres e fundou os Lazaristas e as Filhas da Caridade. É padroeiro das obras de caridade.",
+      "imagem": ""
+    },
+    {
+      "dia": 28,
+      "mes": 9,
+      "nome": "São Venceslau",
+      "historia": "Duque da Boêmia que governou com justiça e fé, assassinado pelo próprio irmão. É padroeiro da República Tcheca.",
+      "imagem": ""
+    },
+    {
+      "dia": 29,
+      "mes": 9,
+      "nome": "São Miguel, São Gabriel e São Rafael",
+      "historia": "Os três arcanjos: Miguel, que combate o mal; Gabriel, que anunciou a Maria; e Rafael, que cura e acompanha os caminhos.",
+      "imagem": ""
+    },
+    {
+      "dia": 30,
+      "mes": 9,
+      "nome": "São Jerônimo",
+      "historia": "Doutor da Igreja que traduziu a Bíblia para o latim. Disse: \"Ignorar as Escrituras é ignorar Cristo\". Hoje é o Dia da Bíblia.",
+      "imagem": ""
+    },
+    {
+      "dia": 1,
+      "mes": 10,
+      "nome": "Santa Teresinha do Menino Jesus",
+      "historia": "Carmelita francesa que ensinou o \"pequeno caminho\" da confiança e do amor. É padroeira das missões, mesmo sem nunca sair do convento.",
+      "imagem": ""
+    },
+    {
+      "dia": 2,
+      "mes": 10,
+      "nome": "Santos Anjos da Guarda",
+      "historia": "Celebra os anjos que Deus coloca ao lado de cada pessoa para protegê-la e guiá-la no caminho do bem.",
+      "imagem": ""
+    },
+    {
+      "dia": 3,
+      "mes": 10,
+      "nome": "Santos Mártires de Cunhaú e Uruaçu",
+      "historia": "Padre André de Soveral, Padre Ambrósio Francisco Ferro, Mateus Moreira e companheiros, martirizados no Rio Grande do Norte em 1645. São os primeiros mártires do Brasil.",
+      "imagem": ""
+    },
+    {
+      "dia": 4,
+      "mes": 10,
+      "nome": "São Francisco de Assis",
+      "historia": "Hoje, dia 4 de outubro, a Igreja Católica celebra São Francisco de Assis, conhecido como o padroeiro dos animais, do meio ambiente e um exemplo de humildade e amor aos pobres. São Francisco é amplamente reverenciado por sua vida dedicada à simplicidade e ao cuidado com a criação de Deus.",
+      "imagem": "/img/santos/sao-francisco.jpg"
+    },
+    {
+      "dia": 5,
+      "mes": 10,
+      "nome": "Santa Faustina Kowalska",
+      "historia": "No dia 5 de outubro, a Igreja Católica celebra Santa Faustina Kowalska, conhecida como a “Apóstola da Divina Misericórdia”. Santa Faustina foi uma freira polonesa que teve visões de Jesus e foi instruída a promover a devoção à Divina Misericórdia. Sua vida e escritos inspiraram a festa da Divina Misericórdia, celebrada no segundo domingo da Páscoa.",
+      "imagem": "/img/santos/santa-faustina-kowalska.jpg"
+    },
+    {
+      "dia": 6,
+      "mes": 10,
+      "nome": "São Bruno",
+      "historia": "Sacerdote alemão que fundou a Ordem dos Cartuxos, dedicada ao silêncio, à solidão e à oração.",
+      "imagem": ""
+    },
+    {
+      "dia": 7,
+      "mes": 10,
+      "nome": "Nossa Senhora do Rosário",
+      "historia": "Festa que convida a rezar o Rosário, meditando com Maria os mistérios da vida de Jesus.",
+      "imagem": ""
+    },
+    {
+      "dia": 8,
+      "mes": 10,
+      "nome": "São Simeão",
+      "historia": "O ancião justo que esperava o Messias e, ao segurar o Menino Jesus no Templo, louvou a Deus por ver a salvação.",
+      "imagem": ""
+    },
+    {
+      "dia": 9,
+      "mes": 10,
+      "nome": "São Dionísio e companheiros",
+      "historia": "Primeiro bispo de Paris, martirizado no século III com seus companheiros. É padroeiro da França.",
+      "imagem": ""
+    },
+    {
+      "dia": 10,
+      "mes": 10,
+      "nome": "São Daniel Comboni",
+      "historia": "Missionário italiano que dedicou a vida à África, com o lema \"salvar a África com a África\". Fundou os Combonianos.",
+      "imagem": ""
+    },
+    {
+      "dia": 11,
+      "mes": 10,
+      "nome": "São João XXIII, papa",
+      "historia": "O \"papa bom\", de origem camponesa, convocou o Concílio Vaticano II para renovar a Igreja.",
+      "imagem": ""
+    },
+    {
+      "dia": 12,
+      "mes": 10,
+      "nome": "Nossa Senhora Aparecida",
+      "historia": "Em 1717, pescadores encontraram no rio Paraíba do Sul a pequena imagem de Nossa Senhora da Conceição. É a Padroeira do Brasil.",
+      "imagem": ""
+    },
+    {
+      "dia": 13,
+      "mes": 10,
+      "nome": "Santo Eduardo, o Confessor",
+      "historia": "Rei da Inglaterra no século XI, conhecido pela piedade e pela bondade. Construiu a Abadia de Westminster.",
+      "imagem": ""
+    },
+    {
+      "dia": 14,
+      "mes": 10,
+      "nome": "São Calisto I, papa",
+      "historia": "Ex-escravo que se tornou papa no século III, acolheu os pecadores arrependidos e morreu mártir.",
+      "imagem": ""
+    },
+    {
+      "dia": 15,
+      "mes": 10,
+      "nome": "Santa Teresa de Ávila",
+      "historia": "Carmelita espanhola, mística e doutora da Igreja, reformou o Carmelo e ensinou que \"só Deus basta\".",
+      "imagem": ""
+    },
+    {
+      "dia": 16,
+      "mes": 10,
+      "nome": "Santa Edwiges",
+      "historia": "Duquesa da Silésia que usou sua riqueza para ajudar os pobres e os endividados. É a padroeira dos endividados.",
+      "imagem": ""
+    },
+    {
+      "dia": 17,
+      "mes": 10,
+      "nome": "Santo Inácio de Antioquia",
+      "historia": "Bispo de Antioquia e discípulo dos apóstolos, escreveu cartas belíssimas a caminho do martírio em Roma, no século II.",
+      "imagem": ""
+    },
+    {
+      "dia": 18,
+      "mes": 10,
+      "nome": "São Lucas Evangelista",
+      "historia": "Médico e companheiro de São Paulo, escreveu o Evangelho e os Atos dos Apóstolos. É padroeiro dos médicos e artistas.",
+      "imagem": ""
+    },
+    {
+      "dia": 19,
+      "mes": 10,
+      "nome": "São Paulo da Cruz",
+      "historia": "Sacerdote italiano que fundou os Passionistas, dedicados a meditar e pregar a Paixão de Cristo.",
+      "imagem": ""
+    },
+    {
+      "dia": 20,
+      "mes": 10,
+      "nome": "Santa Maria Bertila Boscardin",
+      "historia": "Religiosa italiana humilde que serviu como enfermeira com enorme dedicação, inclusive durante a Primeira Guerra.",
+      "imagem": ""
+    },
+    {
+      "dia": 21,
+      "mes": 10,
+      "nome": "Santa Úrsula",
+      "historia": "Segundo a tradição, jovem princesa martirizada em Colônia com suas companheiras. É padroeira das educadoras.",
+      "imagem": ""
+    },
+    {
+      "dia": 22,
+      "mes": 10,
+      "nome": "São João Paulo II, papa",
+      "historia": "Papa polonês que visitou o mundo inteiro, inclusive o Brasil, e convidou: \"Não tenhais medo! Abri as portas a Cristo!\".",
+      "imagem": ""
+    },
+    {
+      "dia": 23,
+      "mes": 10,
+      "nome": "São João de Capistrano",
+      "historia": "Frade franciscano italiano, pregador incansável que percorreu a Europa anunciando a conversão.",
+      "imagem": ""
+    },
+    {
+      "dia": 24,
+      "mes": 10,
+      "nome": "Santo Antônio Maria Claret",
+      "historia": "Missionário e arcebispo espanhol que fundou os Claretianos e difundiu a fé pela imprensa.",
+      "imagem": ""
+    },
+    {
+      "dia": 25,
+      "mes": 10,
+      "nome": "Santo Antônio de Sant'Ana Galvão",
+      "historia": "Frei Galvão, franciscano nascido em Guaratinguetá (SP), conhecido pelas pílulas de oração. É o primeiro santo nascido no Brasil.",
+      "imagem": ""
+    },
+    {
+      "dia": 26,
+      "mes": 10,
+      "nome": "Santo Evaristo, papa",
+      "historia": "Papa do final do século I, que organizou a Igreja de Roma e morreu mártir.",
+      "imagem": ""
+    },
+    {
+      "dia": 27,
+      "mes": 10,
+      "nome": "São Frumêncio",
+      "historia": "Jovem cristão que, após um naufrágio, levou o Evangelho à Etiópia e se tornou seu primeiro bispo.",
+      "imagem": ""
+    },
+    {
+      "dia": 28,
+      "mes": 10,
+      "nome": "São Simão e São Judas Tadeu",
+      "historia": "Apóstolos de Jesus. São Judas Tadeu é muito invocado nas causas difíceis e desesperadas.",
+      "imagem": ""
+    },
+    {
+      "dia": 29,
+      "mes": 10,
+      "nome": "São Narciso de Jerusalém",
+      "historia": "Bispo de Jerusalém no século II, conhecido pela santidade e por viver mais de cem anos.",
+      "imagem": ""
+    },
+    {
+      "dia": 30,
+      "mes": 10,
+      "nome": "Santo Afonso Rodrigues",
+      "historia": "Viúvo espanhol que se tornou irmão jesuíta e foi porteiro de um colégio por 46 anos, acolhendo a todos como a Cristo.",
+      "imagem": ""
+    },
+    {
+      "dia": 31,
+      "mes": 10,
+      "nome": "São Wolfgang",
+      "historia": "Monge beneditino e bispo de Ratisbona, na Alemanha, no século X, dedicado à educação e à reforma da Igreja.",
+      "imagem": ""
+    },
+    {
+      "dia": 1,
+      "mes": 11,
+      "nome": "Todos os Santos",
+      "historia": "Celebra todos os santos, conhecidos e desconhecidos, que já estão com Deus. Lembra que todos somos chamados à santidade.",
+      "imagem": ""
+    },
+    {
+      "dia": 2,
+      "mes": 11,
+      "nome": "Fiéis Defuntos",
+      "historia": "Dia de rezar por todos os que já partiram, confiando na misericórdia de Deus e na esperança da ressurreição.",
+      "imagem": ""
+    },
+    {
+      "dia": 3,
+      "mes": 11,
+      "nome": "São Martinho de Lima",
+      "historia": "Irmão dominicano peruano, filho de pai espanhol e mãe negra, cuidava dos pobres, doentes e até dos animais.",
+      "imagem": ""
+    },
+    {
+      "dia": 4,
+      "mes": 11,
+      "nome": "São Carlos Borromeu",
+      "historia": "Cardeal e arcebispo de Milão, aplicou as reformas do Concílio de Trento e cuidou do povo durante a peste.",
+      "imagem": ""
+    },
+    {
+      "dia": 5,
+      "mes": 11,
+      "nome": "Santa Isabel e São Zacarias",
+      "historia": "Pais de São João Batista, que receberam o filho na velhice como presente de Deus.",
+      "imagem": ""
+    },
+    {
+      "dia": 6,
+      "mes": 11,
+      "nome": "São Leonardo de Noblac",
+      "historia": "Eremita francês do século VI, protetor dos prisioneiros e das gestantes.",
+      "imagem": ""
+    },
+    {
+      "dia": 7,
+      "mes": 11,
+      "nome": "São Vilibrordo",
+      "historia": "Monge inglês que evangelizou a Holanda e foi o primeiro bispo de Utrecht, no século VIII.",
+      "imagem": ""
+    },
+    {
+      "dia": 8,
+      "mes": 11,
+      "nome": "Santa Isabel da Trindade",
+      "historia": "Carmelita francesa, mística, que viveu intensamente a presença de Deus na alma. Morreu aos 26 anos.",
+      "imagem": ""
+    },
+    {
+      "dia": 9,
+      "mes": 11,
+      "nome": "Dedicação da Basílica de Latrão",
+      "historia": "Celebra a catedral do Papa em Roma, chamada \"mãe e cabeça de todas as igrejas\".",
+      "imagem": ""
+    },
+    {
+      "dia": 10,
+      "mes": 11,
+      "nome": "São Leão Magno, papa",
+      "historia": "Papa e doutor da Igreja no século V, defendeu a fé sobre Cristo e convenceu Átila a não invadir Roma.",
+      "imagem": ""
+    },
+    {
+      "dia": 11,
+      "mes": 11,
+      "nome": "São Martinho de Tours",
+      "historia": "Soldado romano que dividiu sua capa com um pobre e depois viu Cristo vestido com ela. Tornou-se monge e bispo.",
+      "imagem": ""
+    },
+    {
+      "dia": 12,
+      "mes": 11,
+      "nome": "São Josafá",
+      "historia": "Arcebispo ucraniano que trabalhou pela unidade entre católicos e ortodoxos e foi martirizado em 1623.",
+      "imagem": ""
+    },
+    {
+      "dia": 13,
+      "mes": 11,
+      "nome": "Santo Estanislau Kostka",
+      "historia": "Jovem polonês que caminhou centenas de quilômetros para entrar nos Jesuítas. Morreu aos 18 anos. É padroeiro dos noviços.",
+      "imagem": ""
+    },
+    {
+      "dia": 14,
+      "mes": 11,
+      "nome": "São José Pignatelli",
+      "historia": "Jesuíta espanhol que manteve unidos seus irmãos durante a supressão da Companhia de Jesus.",
+      "imagem": ""
+    },
+    {
+      "dia": 15,
+      "mes": 11,
+      "nome": "Santo Alberto Magno",
+      "historia": "Frade dominicano, bispo e doutor da Igreja, grande cientista e mestre de São Tomás de Aquino.",
+      "imagem": ""
+    },
+    {
+      "dia": 16,
+      "mes": 11,
+      "nome": "Santa Gertrudes, a Grande",
+      "historia": "Monja e mística alemã do século XIII, uma das primeiras a falar da devoção ao Sagrado Coração de Jesus.",
+      "imagem": ""
+    },
+    {
+      "dia": 17,
+      "mes": 11,
+      "nome": "Santa Isabel da Hungria",
+      "historia": "Princesa que usou suas riquezas para fundar hospitais e servir aos pobres com as próprias mãos. É padroeira da Ordem Terceira Franciscana.",
+      "imagem": ""
+    },
+    {
+      "dia": 18,
+      "mes": 11,
+      "nome": "Dedicação das Basílicas de São Pedro e São Paulo",
+      "historia": "Celebra as igrejas construídas sobre os túmulos dos dois apóstolos em Roma.",
+      "imagem": ""
+    },
+    {
+      "dia": 19,
+      "mes": 11,
+      "nome": "São Roque González e companheiros",
+      "historia": "Jesuítas missionários nas reduções do Paraguai e do Rio Grande do Sul, martirizados em 1628.",
+      "imagem": ""
+    },
+    {
+      "dia": 20,
+      "mes": 11,
+      "nome": "Santo Edmundo, rei",
+      "historia": "Rei da Ânglia Oriental, na Inglaterra, martirizado no século IX por não renunciar à fé.",
+      "imagem": ""
+    },
+    {
+      "dia": 21,
+      "mes": 11,
+      "nome": "Apresentação de Nossa Senhora",
+      "historia": "Segundo a tradição, Maria foi apresentada ao Templo ainda menina por seus pais, consagrando-se a Deus.",
+      "imagem": ""
+    },
+    {
+      "dia": 22,
+      "mes": 11,
+      "nome": "Santa Cecília",
+      "historia": "Jovem romana que cantava a Deus em seu coração e foi martirizada. É padroeira dos músicos.",
+      "imagem": ""
+    },
+    {
+      "dia": 23,
+      "mes": 11,
+      "nome": "São Clemente I, papa",
+      "historia": "Terceiro sucessor de São Pedro, escreveu uma carta famosa à comunidade de Corinto e morreu mártir.",
+      "imagem": ""
+    },
+    {
+      "dia": 24,
+      "mes": 11,
+      "nome": "Santo André Dung-Lac e companheiros",
+      "historia": "117 mártires do Vietnã, sacerdotes, religiosos e leigos, mortos entre os séculos XVII e XIX.",
+      "imagem": ""
+    },
+    {
+      "dia": 25,
+      "mes": 11,
+      "nome": "Santa Catarina de Alexandria",
+      "historia": "Jovem sábia que, segundo a tradição, venceu filósofos em debate sobre a fé e foi martirizada no século IV.",
+      "imagem": ""
+    },
+    {
+      "dia": 26,
+      "mes": 11,
+      "nome": "São Leonardo de Porto Maurício",
+      "historia": "Frade franciscano italiano, grande pregador, difundiu a devoção da Via-Sacra.",
+      "imagem": ""
+    },
+    {
+      "dia": 27,
+      "mes": 11,
+      "nome": "Nossa Senhora das Graças",
+      "historia": "Em 1830, Nossa Senhora apareceu a Santa Catarina Labouré e pediu que se cunhasse a Medalha Milagrosa.",
+      "imagem": ""
+    },
+    {
+      "dia": 28,
+      "mes": 11,
+      "nome": "Santa Catarina Labouré",
+      "historia": "Religiosa vicentina francesa que viu Nossa Senhora e recebeu dela a Medalha Milagrosa. Viveu escondida, servindo os idosos.",
+      "imagem": ""
+    },
+    {
+      "dia": 29,
+      "mes": 11,
+      "nome": "São Saturnino",
+      "historia": "Primeiro bispo de Toulouse, na França, martirizado no século III por não adorar ídolos.",
+      "imagem": ""
+    },
+    {
+      "dia": 30,
+      "mes": 11,
+      "nome": "Santo André",
+      "historia": "Pescador, irmão de São Pedro e primeiro discípulo chamado por Jesus. Foi crucificado numa cruz em forma de X.",
+      "imagem": ""
+    },
+    {
+      "dia": 1,
+      "mes": 12,
+      "nome": "São Carlos de Foucauld",
+      "historia": "Ex-militar francês que se converteu e viveu como eremita no deserto do Saara, como irmão universal de todos.",
+      "imagem": ""
+    },
+    {
+      "dia": 2,
+      "mes": 12,
+      "nome": "Santa Bibiana",
+      "historia": "Jovem romana martirizada no século IV, cuja família inteira deu a vida pela fé.",
+      "imagem": ""
+    },
+    {
+      "dia": 3,
+      "mes": 12,
+      "nome": "São Francisco Xavier",
+      "historia": "Jesuíta espanhol, grande missionário na Índia e no Japão. É padroeiro das missões.",
+      "imagem": ""
+    },
+    {
+      "dia": 4,
+      "mes": 12,
+      "nome": "Santa Bárbara",
+      "historia": "Jovem cristã martirizada no século III, invocada contra tempestades e raios. É padroeira dos mineiros e bombeiros.",
+      "imagem": ""
+    },
+    {
+      "dia": 5,
+      "mes": 12,
+      "nome": "São Sabas",
+      "historia": "Monge da Palestina no século VI que fundou vários mosteiros, entre eles o de Mar Saba, que existe até hoje.",
+      "imagem": ""
+    },
+    {
+      "dia": 6,
+      "mes": 12,
+      "nome": "São Nicolau",
+      "historia": "Bispo de Mira, conhecido pela generosidade com as crianças e os pobres. Sua história inspirou a figura do Papai Noel.",
+      "imagem": ""
+    },
+    {
+      "dia": 7,
+      "mes": 12,
+      "nome": "Santo Ambrósio",
+      "historia": "Bispo de Milão e doutor da Igreja, batizou Santo Agostinho e compôs hinos cantados até hoje.",
+      "imagem": ""
+    },
+    {
+      "dia": 8,
+      "mes": 12,
+      "nome": "Imaculada Conceição",
+      "historia": "Maria foi preservada do pecado original desde o primeiro instante de sua vida, preparada por Deus para ser a Mãe de Jesus.",
+      "imagem": ""
+    },
+    {
+      "dia": 9,
+      "mes": 12,
+      "nome": "São Juan Diego",
+      "historia": "Indígena mexicano a quem Nossa Senhora de Guadalupe apareceu em 1531, deixando sua imagem estampada no manto dele.",
+      "imagem": ""
+    },
+    {
+      "dia": 10,
+      "mes": 12,
+      "nome": "Nossa Senhora de Loreto",
+      "historia": "Segundo a tradição, a casa de Nazaré onde Maria viveu foi levada para Loreto, na Itália. É padroeira da aviação.",
+      "imagem": ""
+    },
+    {
+      "dia": 11,
+      "mes": 12,
+      "nome": "São Dâmaso I, papa",
+      "historia": "Papa do século IV que incentivou São Jerônimo a traduzir a Bíblia e cuidou dos túmulos dos mártires.",
+      "imagem": ""
+    },
+    {
+      "dia": 12,
+      "mes": 12,
+      "nome": "Nossa Senhora de Guadalupe",
+      "historia": "Em 1531, Maria apareceu a São Juan Diego no México com traços indígenas. É a Padroeira da América Latina.",
+      "imagem": ""
+    },
+    {
+      "dia": 13,
+      "mes": 12,
+      "nome": "Santa Luzia",
+      "historia": "Jovem de Siracusa martirizada no século IV. Seu nome significa \"luz\", e ela é a protetora dos olhos e da visão.",
+      "imagem": ""
+    },
+    {
+      "dia": 14,
+      "mes": 12,
+      "nome": "São João da Cruz",
+      "historia": "Carmelita espanhol, místico e doutor da Igreja, reformou o Carmelo com Santa Teresa e escreveu poemas sobre o amor de Deus.",
+      "imagem": ""
+    },
+    {
+      "dia": 15,
+      "mes": 12,
+      "nome": "Santa Maria Crucificada di Rosa",
+      "historia": "Religiosa italiana que fundou as Servas da Caridade e cuidou dos doentes durante a epidemia de cólera.",
+      "imagem": ""
+    },
+    {
+      "dia": 16,
+      "mes": 12,
+      "nome": "Santa Adelaide",
+      "historia": "Imperatriz do Sacro Império que, após muitos sofrimentos, governou com sabedoria e generosidade com os pobres.",
+      "imagem": ""
+    },
+    {
+      "dia": 17,
+      "mes": 12,
+      "nome": "São Lázaro",
+      "historia": "Amigo de Jesus, irmão de Marta e Maria, foi ressuscitado por Ele em Betânia.",
+      "imagem": ""
+    },
+    {
+      "dia": 18,
+      "mes": 12,
+      "nome": "Nossa Senhora do Ó",
+      "historia": "Também chamada Nossa Senhora da Expectação do Parto, celebra Maria esperando o nascimento de Jesus. É invocada pelas gestantes.",
+      "imagem": ""
+    },
+    {
+      "dia": 19,
+      "mes": 12,
+      "nome": "Santo Anastácio I, papa",
+      "historia": "Papa do final do século IV, conhecido pela pobreza de vida e pela defesa da fé.",
+      "imagem": ""
+    },
+    {
+      "dia": 20,
+      "mes": 12,
+      "nome": "São Domingos de Silos",
+      "historia": "Abade beneditino espanhol do século XI, conhecido pela caridade e pela libertação de cristãos cativos.",
+      "imagem": ""
+    },
+    {
+      "dia": 21,
+      "mes": 12,
+      "nome": "São Pedro Canísio",
+      "historia": "Jesuíta holandês e doutor da Igreja, escreveu catecismos que formaram gerações na fé.",
+      "imagem": ""
+    },
+    {
+      "dia": 22,
+      "mes": 12,
+      "nome": "Santa Francisca Xavier Cabrini",
+      "historia": "Religiosa italiana que dedicou a vida aos imigrantes nos Estados Unidos. É padroeira dos imigrantes.",
+      "imagem": ""
+    },
+    {
+      "dia": 23,
+      "mes": 12,
+      "nome": "São João Câncio",
+      "historia": "Sacerdote e professor polonês, conhecido pela caridade com os pobres e pela humildade.",
+      "imagem": ""
+    },
+    {
+      "dia": 24,
+      "mes": 12,
+      "nome": "Santa Adélia",
+      "historia": "Abadessa do século VIII, filha de família nobre, que dedicou a vida à oração e ao cuidado dos pobres.",
+      "imagem": ""
+    },
+    {
+      "dia": 25,
+      "mes": 12,
+      "nome": "Natal do Senhor",
+      "historia": "O Filho de Deus se fez homem e nasceu em Belém, da Virgem Maria. \"O Verbo se fez carne e habitou entre nós.\"",
+      "imagem": ""
+    },
+    {
+      "dia": 26,
+      "mes": 12,
+      "nome": "Santo Estêvão",
+      "historia": "Diácono e primeiro mártir da Igreja, morreu apedrejado perdoando seus algozes, como Jesus.",
+      "imagem": ""
+    },
+    {
+      "dia": 27,
+      "mes": 12,
+      "nome": "São João Evangelista",
+      "historia": "O discípulo amado, que repousou a cabeça no peito de Jesus e recebeu Maria como mãe ao pé da cruz.",
+      "imagem": ""
+    },
+    {
+      "dia": 28,
+      "mes": 12,
+      "nome": "Santos Inocentes",
+      "historia": "Meninos de Belém mortos por ordem de Herodes, que queria matar o Menino Jesus. São venerados como mártires.",
+      "imagem": ""
+    },
+    {
+      "dia": 29,
+      "mes": 12,
+      "nome": "São Tomás Becket",
+      "historia": "Arcebispo de Cantuária que defendeu a liberdade da Igreja diante do rei e foi assassinado na catedral em 1170.",
+      "imagem": ""
+    },
+    {
+      "dia": 30,
+      "mes": 12,
+      "nome": "São Félix I, papa",
+      "historia": "Papa do século III que defendeu a fé sobre a divindade e a humanidade de Cristo.",
+      "imagem": ""
+    },
+    {
+      "dia": 31,
+      "mes": 12,
+      "nome": "São Silvestre I",
+      "historia": "São Silvestre I foi o papa durante o Concílio de Niceia e um dos primeiros a usar o título de 'Papa'.",
+      "imagem": ""
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+# =========================================================
+# Painel de administração do site (Decap CMS)
+# Endereço: https://SEU-SITE/admin
+# =========================================================
+
+backend:
+  name: github
+  repo: USUARIO-DO-GITHUB/NOME-DO-REPOSITORIO   # <- preencher na hora de publicar
+  branch: main
+  commit_messages:
+    create: 'Painel: cria {{collection}} "{{slug}}"'
+    update: 'Painel: atualiza {{collection}} "{{slug}}"'
+    delete: 'Painel: remove {{collection}} "{{slug}}"'
+    uploadMedia: 'Painel: envia foto "{{path}}"'
+    deleteMedia: 'Painel: remove foto "{{path}}"'
+
+# Permite testar o painel no computador (com "npx decap-server" rodando)
+local_backend: true
+
+locale: pt
+
+# Logo da Tânia na tela de entrada e link "ver site" no painel
+logo_url: /Tania_Castro_Artesanatos_1.png
+site_url: /
+display_url: /
+
+# Onde as fotos enviadas pelo painel são guardadas
+media_folder: img/produtos
+public_folder: /img/produtos
+
+# Nomes de arquivo sem acentos e sem espaços
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: '-'
+
+collections:
+
+  # ---------------------------------------------------------
+  # Catálogo de produtos
+  # ---------------------------------------------------------
+  - name: catalogo
+    label: Catálogo
+    description: Cadastre, edite ou esconda as peças que aparecem no site.
+    editor:
+      preview: false
+    files:
+      - name: produtos
+        label: Peças do catálogo
+        file: dados/produtos.json
+        fields:
+          - label: Peças
+            name: produtos
+            widget: list
+            label_singular: peça
+            add_to_top: true
+            collapsed: true
+            summary: '{{fields.nome}}  ·  {{fields.categoria}}'
+            fields:
+              - label: Nome da peça
+                name: nome
+                widget: string
+                hint: 'Ex.: Terço de Nossa Senhora de Fátima'
+
+              - label: Categoria
+                name: categoria
+                widget: select
+                options:
+                  - Casamento
+                  - Batizado
+                  - Primeira Comunhão
+                  - Terços
+                  - Imagens Sacras
+                  - Presentes
+                hint: Categorias sem nenhuma peça não aparecem no site.
+
+              - label: Foto
+                name: foto
+                widget: image
+                required: false
+                choose_url: false
+                hint: Foto quadrada ou em pé fica melhor. Sem foto, aparece "Foto em breve".
+
+              - label: Descrição
+                name: descricao
+                widget: text
+                required: false
+                hint: 'Materiais, tamanho, detalhes. Ex.: Porta-aliança com pérolas e renda, 25 cm.'
+
+              - label: Preço (R$)
+                name: preco
+                widget: number
+                value_type: float
+                min: 0
+                step: 0.01
+                required: false
+                hint: 'Só números, ex.: 80 ou 49.90. Deixe vazio se for sob consulta.'
+
+              - label: Preço sob consulta
+                name: sob_consulta
+                widget: boolean
+                default: false
+                hint: Ligue para mostrar "Sob consulta" em vez do preço.
+
+              - label: Selo (opcional)
+                name: selo
+                widget: string
+                required: false
+                hint: 'Etiqueta sobre a foto. Ex.: Novidade, Personalizável, Mais vendido'
+
+              - label: Destaque na página inicial
+                name: destaque
+                widget: boolean
+                default: false
+                hint: Aparece em "Peças em destaque" (até 5 peças).
+
+              - label: Mostrar no site
+                name: disponivel
+                widget: boolean
+                default: true
+                hint: Desligue para esconder a peça sem apagá-la.
+
+  # ---------------------------------------------------------
+  # Santo do Dia
+  # ---------------------------------------------------------
+  - name: santo-do-dia
+    label: Santo do Dia
+    description: Cadastre o santo de cada dia do ano.
+    editor:
+      preview: false
+    files:
+      - name: santos
+        label: Calendário de santos
+        file: dados/santos.json
+        fields:
+          - label: Santos
+            name: santos
+            widget: list
+            label_singular: santo
+            add_to_top: true
+            collapsed: true
+            summary: '{{fields.dia}}/{{fields.mes}}  ·  {{fields.nome}}'
+            fields:
+              - label: Dia
+                name: dia
+                widget: number
+                value_type: int
+                min: 1
+                max: 31
+
+              - label: Mês
+                name: mes
+                widget: select
+                options:
+                  - { label: Janeiro, value: 1 }
+                  - { label: Fevereiro, value: 2 }
+                  - { label: Março, value: 3 }
+                  - { label: Abril, value: 4 }
+                  - { label: Maio, value: 5 }
+                  - { label: Junho, value: 6 }
+                  - { label: Julho, value: 7 }
+                  - { label: Agosto, value: 8 }
+                  - { label: Setembro, value: 9 }
+                  - { label: Outubro, value: 10 }
+                  - { label: Novembro, value: 11 }
+                  - { label: Dezembro, value: 12 }
+
+              - label: Nome do santo
+                name: nome
+                widget: string
+
+              - label: História
+                name: historia
+                widget: text
+
+              - label: Imagem
+                name: imagem
+                widget: image
+                required: false
+                choose_url: false
+                media_folder: /img/santos
+                public_folder: /img/santos
+
+  # ---------------------------------------------------------
+  # Orações
+  # ---------------------------------------------------------
+  - name: oracoes
+    label: Orações
+    description: Orações que aparecem na página Orações.
+    editor:
+      preview: false
+    files:
+      - name: oracoes
+        label: Lista de orações
+        file: dados/oracoes.json
+        fields:
+          - label: Orações
+            name: oracoes
+            widget: list
+            label_singular: oração
+            collapsed: true
+            summary: '{{fields.titulo}}  ·  {{fields.categoria}}'
+            fields:
+              - label: Título
+                name: titulo
+                widget: string
+              - label: Categoria
+                name: categoria
+                widget: select
+                options:
+                  - Orações do dia a dia
+                  - Orações a Nossa Senhora
+                  - Anjos e santos
+                  - Orações do Terço
+                  - Orações especiais
+              - label: Texto da oração
+                name: texto
+                widget: text
+                hint: Cada linha que você quebrar aqui aparece quebrada no site.
+
+  # ---------------------------------------------------------
+  # Páginas
+  # ---------------------------------------------------------
+  - name: paginas
+    label: Páginas
+    description: Textos da página Sobre a Tânia.
+    editor:
+      preview: false
+    files:
+      - name: sobre
+        label: Sobre a Tânia
+        file: dados/sobre.json
+        fields:
+          - label: Título
+            name: titulo
+            widget: string
+          - label: Subtítulo
+            name: subtitulo
+            widget: string
+            required: false
+          - label: Foto principal
+            name: foto
+            widget: image
+            required: false
+            choose_url: false
+            hint: Uma foto da Tânia ou de uma peça especial. Foto em pé fica melhor.
+          - label: Texto
+            name: texto
+            widget: text
+            hint: Conte a história da Tânia. Deixe uma linha em branco entre os parágrafos.
+          - label: Frase em destaque
+            name: frase
+            widget: string
+            required: false
+          - label: Galeria de trabalhos
+            name: galeria
+            widget: list
+            label_singular: foto
+            required: false
+            summary: '{{fields.legenda}}'
+            fields:
+              - label: Foto
+                name: foto
+                widget: image
+                choose_url: false
+              - label: Legenda
+                name: legenda
+                widget: string
+                required: false
